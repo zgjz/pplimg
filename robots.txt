@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://pplimg.zgjz.org/sitemap.xml
