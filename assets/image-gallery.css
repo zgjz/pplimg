@@ -263,7 +263,7 @@ textarea {
 }
 
 .tile {
-  display: inline-block;
+  display: block;
   width: 100%;
   margin: 0 0 1.05rem;
   break-inside: avoid;
@@ -790,6 +790,11 @@ details.ledger-note p {
 .notfound-links a:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.rights-hero h1 {
+  max-width: none;
+  font-size: clamp(2.8rem, 5.6vw, 5.6rem);
 }
 
 .rights-body {
