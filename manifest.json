@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T02:41:51.124Z",
+  "generated_at": "2026-12-08T04:15:20.944Z",
   "shard": "pplimg",
   "domain": "pplimg.zgjz.org",
   "base_url": "https://pplimg.zgjz.org",
-  "total_assets": 91,
-  "total_files": 371,
-  "total_bytes": 42323745,
+  "total_assets": 87,
+  "total_files": 478,
+  "total_bytes": 50866524,
   "rights_note": "每张图片的许可与署名见 assets[].license / attribution_text；使用前请保留署名。",
   "assets": [
     {
@@ -14,26 +14,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/adolf-loos-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/adolf-loos-640.jpg",
+      "path": "photos/adolf-loos-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/adolf-loos-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "adolf-loos-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 47422,
-          "sha256": "d27f544364e973d3555a927753a66e55d8127ef741626ed8203acbad29c6b02c",
+          "bytes": 64667,
+          "sha256": "f60f06e99029f862b36066cd265ec272d49b5ca6be99ace88cc851ba363efea6",
           "url": "https://pplimg.zgjz.org/photos/adolf-loos-640.avif"
         },
         {
@@ -48,12 +49,36 @@
           "name": "adolf-loos-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 84358,
-          "sha256": "f991eda7913dfd6f85c78b2e26a9653b78ae3f89473dd9e9cc5bff8272a2f68a",
+          "bytes": 100798,
+          "sha256": "6200aa38397a2e16f70c552e11e17a3ffa3641403d0f42eacfae4f4999130bdf",
           "url": "https://pplimg.zgjz.org/photos/adolf-loos-640.webp"
+        },
+        {
+          "name": "adolf-loos-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 208511,
+          "sha256": "0577290d786c099e2555f6d78f39d71ecda381ea33d0aa3c39d5e377a5be3e9d",
+          "url": "https://pplimg.zgjz.org/photos/adolf-loos-1280.avif"
+        },
+        {
+          "name": "adolf-loos-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 347942,
+          "sha256": "ca28066ef515742ebcb24db0e97705c2270ef9298884f9ae1ed95857c0429fb4",
+          "url": "https://pplimg.zgjz.org/photos/adolf-loos-1280.jpg"
+        },
+        {
+          "name": "adolf-loos-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 310086,
+          "sha256": "9cd044708c1752447ea27deb102402294091e47d176f15a292979cd9b0a3ef56",
+          "url": "https://pplimg.zgjz.org/photos/adolf-loos-1280.webp"
         }
       ],
-      "bytes": 214849,
+      "bytes": 1115073,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -72,72 +97,7 @@
       "attribution_text": "Franz Löwy／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/adolf-loos.jpg",
-      "notes": "Commons: Adolf Loos (1870–1933) (vor 1920; Franz Löwy) | page: Commons search | original 1157x1519 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
-    },
-    {
-      "asset_id": "adolf-loos-17d2bb",
-      "home_shard": "pplimg",
-      "domain": "pplimg.zgjz.org",
-      "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/adolf-loos-17d2bb-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/adolf-loos-17d2bb-640.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 640,
-      "default_format": "jpg",
-      "files": [
-        {
-          "name": "adolf-loos-17d2bb-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 47422,
-          "sha256": "d27f544364e973d3555a927753a66e55d8127ef741626ed8203acbad29c6b02c",
-          "url": "https://pplimg.zgjz.org/photos/adolf-loos-17d2bb-640.avif"
-        },
-        {
-          "name": "adolf-loos-17d2bb-640.jpg",
-          "width": 640,
-          "format": "jpg",
-          "bytes": 83069,
-          "sha256": "03431a887f93316581646890066ce9e8bdc1c5c14c4cb3dd65f47061f2f46405",
-          "url": "https://pplimg.zgjz.org/photos/adolf-loos-17d2bb-640.jpg"
-        },
-        {
-          "name": "adolf-loos-17d2bb-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 84358,
-          "sha256": "f991eda7913dfd6f85c78b2e26a9653b78ae3f89473dd9e9cc5bff8272a2f68a",
-          "url": "https://pplimg.zgjz.org/photos/adolf-loos-17d2bb-640.webp"
-        }
-      ],
-      "bytes": 214849,
-      "asset_type": "photo",
-      "asset_domain": "people",
-      "primary_subject": "person_or_group",
-      "medium": "portrait_or_event",
-      "item_ids": [
-        "adolf-loos"
-      ],
-      "caption_zh": "阿道夫·路斯肖像（约1920年，Franz Löwy 摄）。阿道夫·路斯（1870—1933）是奥地利与捷克斯洛伐克建筑师、理论家，被视为现代建筑的重要先驱。他在美国芝加哥深受路易斯·沙利文影响，定居维也纳后反对世纪之交盛行的装饰趣味与分离派风格。其名文《装饰与罪恶》把装饰视为浪费劳动与材料，主张以简洁形式回应现代生活。",
-      "caption_en": "Portrait of Adolf Loos.",
-      "creator": "Franz Löwy",
-      "license": "Public domain",
-      "license_url": "",
-      "license_evidence": "assets/license-evidence/adolf-loos-17d2bb.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "Franz Löwy／Public domain／Wikimedia Commons",
-      "rights_status": "duplicate",
-      "source_file": "assets/photos/_originals/adolf-loos-17d2bb.jpg",
-      "notes": "Commons: Adolf Loos (1870–1933) (vor 1920; Franz Löwy) | page: Commons search | original 1157x1519 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Adolf Loos (1870–1933) (vor 1920; Franz Löwy) | page: Commons search | original 1157x1519 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2888 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fce%2FAdolf_Loos_%25281870%25E2%2580%25931933%2529_%2528vor_1920%253B_Franz_L%25C3%25B6wy%2529.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "alberti",
@@ -163,44 +123,44 @@
           "name": "alberti-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 57554,
-          "sha256": "8235b30b8fc36b98df7e3c65a4d286bf11acbd64bf3f2b74a1f41c6a60475ed2",
+          "bytes": 65731,
+          "sha256": "b02e6f1aa42ab6c1ccacf468cb3af11a827f6d1268173fcc57cc82bc0c24e0e5",
           "url": "https://pplimg.zgjz.org/photos/alberti-640.avif"
         },
         {
           "name": "alberti-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 96312,
-          "sha256": "8fe09dcb93f154e004804caa762b4c0d7cc5838d744480f9921d8711539f3927",
+          "bytes": 96650,
+          "sha256": "287ad82e89d43d535d5617dc0cbf1efc94bfebdc1c243e15ef4e08577dd2338e",
           "url": "https://pplimg.zgjz.org/photos/alberti-640.webp"
         },
         {
           "name": "alberti-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 270250,
-          "sha256": "3aead809cb7979239d5e2f2447a24b4af48696529d81bd7ee8647db72144bec1",
+          "bytes": 272718,
+          "sha256": "ba161adf6fd1f98a49c9075a41eb198d3b09133b39515c64ddfaac74d96ac2aa",
           "url": "https://pplimg.zgjz.org/photos/alberti-1280.avif"
         },
         {
           "name": "alberti-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 472448,
-          "sha256": "aa9ad9b959127643e1e9468234e223f8f9ad5091e2db18e144d7e5bce6863907",
+          "bytes": 413359,
+          "sha256": "9ab5c359cd36888211712590f23d409a0962e24e8cbd63290000e1586ceb8878",
           "url": "https://pplimg.zgjz.org/photos/alberti-1280.jpg"
         },
         {
           "name": "alberti-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 462524,
-          "sha256": "5770e46141d965f8ade88a794e6f286107f58ca86abdca21f67fdb42b544d5fa",
+          "bytes": 407120,
+          "sha256": "2facd2e63092798fb3490772bce5965a27244d9daf50e92d640d1ee724ec5bb4",
           "url": "https://pplimg.zgjz.org/photos/alberti-1280.webp"
         }
       ],
-      "bytes": 1359088,
+      "bytes": 1255578,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -219,15 +179,15 @@
       "attribution_text": "Leon Battista Alberti／CC0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/alberti.jpg",
-      "notes": "Commons: Self-Portrait title QS:P1476,en:\"Self-Portrait \" label QS:Len,\"Self-Portrait \" label QS:Lde,\"Selbstporträt\" label QS:Lfr,\"Autoportrait\" | page: Leon Battista Alberti | original 2863x4000 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Self-Portrait title QS:P1476,en:\"Self-Portrait \" label QS:Len,\"Self-Portrait \" label QS:Lde,\"Selbstporträt\" label QS:Lfr,\"Autoportrait\" | page: Leon Battista Alberti | original 2863x4000 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3074 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F34%2FLeon_Battista_Alberti%252C_Self-Portrait%252C_c._1435%252C_NGA_43845.jpg&w=2200&output=jpg"
     },
     {
-      "asset_id": "alberti-6c7b40",
+      "asset_id": "alvar-aalto",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/alberti-6c7b40-1280.jpg",
-      "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-1280.jpg",
+      "path": "photos/alvar-aalto-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/alvar-aalto-1280.jpg",
       "shard_dir": "photos",
       "widths": [
         640,
@@ -242,92 +202,11 @@
       "default_format": "jpg",
       "files": [
         {
-          "name": "alberti-6c7b40-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 57554,
-          "sha256": "8235b30b8fc36b98df7e3c65a4d286bf11acbd64bf3f2b74a1f41c6a60475ed2",
-          "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-640.avif"
-        },
-        {
-          "name": "alberti-6c7b40-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 96312,
-          "sha256": "8fe09dcb93f154e004804caa762b4c0d7cc5838d744480f9921d8711539f3927",
-          "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-640.webp"
-        },
-        {
-          "name": "alberti-6c7b40-1280.avif",
-          "width": 1280,
-          "format": "avif",
-          "bytes": 270250,
-          "sha256": "3aead809cb7979239d5e2f2447a24b4af48696529d81bd7ee8647db72144bec1",
-          "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-1280.avif"
-        },
-        {
-          "name": "alberti-6c7b40-1280.jpg",
-          "width": 1280,
-          "format": "jpg",
-          "bytes": 472448,
-          "sha256": "aa9ad9b959127643e1e9468234e223f8f9ad5091e2db18e144d7e5bce6863907",
-          "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-1280.jpg"
-        },
-        {
-          "name": "alberti-6c7b40-1280.webp",
-          "width": 1280,
-          "format": "webp",
-          "bytes": 462524,
-          "sha256": "5770e46141d965f8ade88a794e6f286107f58ca86abdca21f67fdb42b544d5fa",
-          "url": "https://pplimg.zgjz.org/photos/alberti-6c7b40-1280.webp"
-        }
-      ],
-      "bytes": 1359088,
-      "asset_type": "photo",
-      "asset_domain": "people",
-      "primary_subject": "person_or_group",
-      "medium": "portrait_or_event",
-      "item_ids": [
-        "alberti"
-      ],
-      "caption_zh": "莱昂·巴蒂斯塔·阿尔伯蒂肖像。",
-      "caption_en": "Portrait of Leon Battista Alberti.",
-      "creator": "Leon Battista Alberti",
-      "license": "CC0",
-      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "license_evidence": "assets/license-evidence/alberti-6c7b40.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "Leon Battista Alberti／CC0／Wikimedia Commons",
-      "rights_status": "duplicate",
-      "source_file": "assets/photos/_originals/alberti-6c7b40.jpg",
-      "notes": "Commons: Self-Portrait title QS:P1476,en:\"Self-Portrait \" label QS:Len,\"Self-Portrait \" label QS:Lde,\"Selbstporträt\" label QS:Lfr,\"Autoportrait\" | page: Leon Battista Alberti | original 2863x4000 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
-    },
-    {
-      "asset_id": "alvar-aalto",
-      "home_shard": "pplimg",
-      "domain": "pplimg.zgjz.org",
-      "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/alvar-aalto-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/alvar-aalto-640.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 640,
-      "default_format": "jpg",
-      "files": [
-        {
           "name": "alvar-aalto-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 17954,
-          "sha256": "2897c919dc161e5daaa6a915bcda347f5558be4da50b19b7b6524400e65d62a0",
+          "bytes": 22831,
+          "sha256": "c7a728cd89e9354c5f982d0a9ea1910367a3f1a3c58fdc454c79c2c848e3e9f9",
           "url": "https://pplimg.zgjz.org/photos/alvar-aalto-640.avif"
         },
         {
@@ -342,12 +221,36 @@
           "name": "alvar-aalto-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 20234,
-          "sha256": "6fb6494cacb4965ae500eb4f4f76b6ae58c6e14404a05d5d7d4342a847769898",
+          "bytes": 28998,
+          "sha256": "48efed1552be4d8e9d008a17d76fcaa925db1a054e5a94577d055d9e1b2e80ab",
           "url": "https://pplimg.zgjz.org/photos/alvar-aalto-640.webp"
+        },
+        {
+          "name": "alvar-aalto-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 72419,
+          "sha256": "78e1e7cd665e60d7caae320f07bf703f82657568119bfd1d1fb3e149f2109650",
+          "url": "https://pplimg.zgjz.org/photos/alvar-aalto-1280.avif"
+        },
+        {
+          "name": "alvar-aalto-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 169335,
+          "sha256": "eb294d7fabc7f67ab919e15925b171854b1a8a4ed51a241a914620b542b7ad93",
+          "url": "https://pplimg.zgjz.org/photos/alvar-aalto-1280.jpg"
+        },
+        {
+          "name": "alvar-aalto-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 89766,
+          "sha256": "5130c13ba5d241ca2cc4b55d09a46dfe1ec2a6a47c964030740ef9d76bc48832",
+          "url": "https://pplimg.zgjz.org/photos/alvar-aalto-1280.webp"
         }
       ],
-      "bytes": 78601,
+      "bytes": 423762,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -366,7 +269,7 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/alvar-aalto.jpg",
-      "notes": "Commons: Alvar Aalto1 | page: Alvar Aalto | original 1200x1585 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Alvar Aalto1 | page: Alvar Aalto | original 1200x1585 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2906 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F25%2FAlvar_Aalto1.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "antoni-gaudi",
@@ -455,18 +358,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/antonio-santelia-500.jpg",
-      "url": "https://pplimg.zgjz.org/photos/antonio-santelia-500.jpg",
+      "path": "photos/antonio-santelia-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/antonio-santelia-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        500
+        500,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 500,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -492,9 +397,49 @@
           "bytes": 41148,
           "sha256": "bfbf5d89afa57aa6dfdbf81e675e276786235aba7428256ba60ac10bd5e0a25e",
           "url": "https://pplimg.zgjz.org/photos/antonio-santelia-500.webp"
+        },
+        {
+          "name": "antonio-santelia-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 50218,
+          "sha256": "f26c19fb5047e8498ecc062fedc24054ed75d637cf69d9182a891f0a57f5a1f3",
+          "url": "https://pplimg.zgjz.org/photos/antonio-santelia-640.avif"
+        },
+        {
+          "name": "antonio-santelia-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 66898,
+          "sha256": "e5ed7c6db898b7a53f2c65f45ba1bc31da74f6753a25df4fc6c873f285fc3733",
+          "url": "https://pplimg.zgjz.org/photos/antonio-santelia-640.webp"
+        },
+        {
+          "name": "antonio-santelia-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 85949,
+          "sha256": "ad8da108dd7e3c57fe7e32d2f16775bb06743fb4e379357e9a723af3bb2f79ac",
+          "url": "https://pplimg.zgjz.org/photos/antonio-santelia-1280.avif"
+        },
+        {
+          "name": "antonio-santelia-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 219322,
+          "sha256": "273dc5211744e0f34140aaf0908e3054a90cd99dc6366fdc398bb24252fb8252",
+          "url": "https://pplimg.zgjz.org/photos/antonio-santelia-1280.jpg"
+        },
+        {
+          "name": "antonio-santelia-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 144000,
+          "sha256": "8beff7b6cf0b29edef732da899f7f80b14efaa9c33a26287cd4a4a0695c90346",
+          "url": "https://pplimg.zgjz.org/photos/antonio-santelia-1280.webp"
         }
       ],
-      "bytes": 130068,
+      "bytes": 696455,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -513,33 +458,34 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/antonio-santelia.jpg",
-      "notes": "Commons: Antonio Sant'Elia | page: Antonio Sant'Elia | original 500x762 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Antonio Sant'Elia | page: Antonio Sant'Elia | original 500x762 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3353 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbb%2FAntonio_Sant%2527Elia.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "arata-isozaki",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/arata-isozaki-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/arata-isozaki-640.jpg",
+      "path": "photos/arata-isozaki-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/arata-isozaki-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "arata-isozaki-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 14726,
-          "sha256": "017c2a3daa4bde1151d6015ae31350a18199cd9d73dac8f8e3e5d7698445b4a2",
+          "bytes": 18133,
+          "sha256": "eb1edb042519e4983e2373d48af90b78c6e9433aad1b5fec46f4d4a8f974a738",
           "url": "https://pplimg.zgjz.org/photos/arata-isozaki-640.avif"
         },
         {
@@ -554,12 +500,36 @@
           "name": "arata-isozaki-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 20936,
-          "sha256": "87955ed453a891f7cd8da4c7b8f9b6012dc25b533a806d1bc40c6dd2267b6265",
+          "bytes": 25170,
+          "sha256": "cf645351bf3d05979b8608adafee42aec7039a948658cd49c44a60284af7611a",
           "url": "https://pplimg.zgjz.org/photos/arata-isozaki-640.webp"
+        },
+        {
+          "name": "arata-isozaki-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 47827,
+          "sha256": "7523e929b8c4ea31eb2ec594f8cda6642a592557e90898f3f5addd5d78cde51a",
+          "url": "https://pplimg.zgjz.org/photos/arata-isozaki-1280.avif"
+        },
+        {
+          "name": "arata-isozaki-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 94217,
+          "sha256": "5f621ecaa0d73b70c475f919bba08916e54820a9096e6940f3e5106d7e385985",
+          "url": "https://pplimg.zgjz.org/photos/arata-isozaki-1280.jpg"
+        },
+        {
+          "name": "arata-isozaki-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 67898,
+          "sha256": "c6a98e0e045cfd878e32f7a71e58996f8785c4142d29722d44ef743d8de52990",
+          "url": "https://pplimg.zgjz.org/photos/arata-isozaki-1280.webp"
         }
       ],
-      "bytes": 62535,
+      "bytes": 280118,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -578,33 +548,34 @@
       "attribution_text": "摄影：Manel Armengol / Archivo／CC BY-SA 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/arata-isozaki.jpg",
-      "notes": "Commons: ARATA ISOZAKI, ARCHITECT 01 | page: Arata Isozaki | original 1000x758 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: ARATA ISOZAKI, ARCHITECT 01 | page: Arata Isozaki | original 1000x758 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1668 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbc%2FARATA_ISOZAKI%252C_ARCHITECT_01.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "balkrishna-doshi",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/balkrishna-doshi-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-640.jpg",
+      "path": "photos/balkrishna-doshi-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "balkrishna-doshi-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 28163,
-          "sha256": "df631fc3b4d6f23d260b20ae3e234d58e59b6112935149f7c62fd76d67141723",
+          "bytes": 38136,
+          "sha256": "cbd7611eaabf9064bbe05faa4ec3af90b45c7186606a3e3a566fe85a75c85404",
           "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-640.avif"
         },
         {
@@ -619,12 +590,36 @@
           "name": "balkrishna-doshi-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 34336,
-          "sha256": "c4bc64b957b183f24b03353817e9e70a06b64be6031b8fda42704059a13b38c8",
+          "bytes": 46466,
+          "sha256": "3d4106bf65abefa794f277c9dc6d0609618a5270c2fcffae0078082932524edd",
           "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-640.webp"
+        },
+        {
+          "name": "balkrishna-doshi-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 109242,
+          "sha256": "a6561ef3d7e90b9f52d565051f8f45acd3ecfb2b21950de69e72ab00407d55b5",
+          "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-1280.avif"
+        },
+        {
+          "name": "balkrishna-doshi-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 225696,
+          "sha256": "ab2965ba984aef10d79ad81c2bfcca8255070721310ca6288d2ee1dfd15e3d60",
+          "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-1280.jpg"
+        },
+        {
+          "name": "balkrishna-doshi-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 127412,
+          "sha256": "768c490a8344f9a984e746cc8a3e152d525357e92c7200b2b7a44c914b332923",
+          "url": "https://pplimg.zgjz.org/photos/balkrishna-doshi-1280.webp"
         }
       ],
-      "bytes": 121966,
+      "bytes": 606419,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -643,7 +638,7 @@
       "attribution_text": "摄影：Sanyam Bahga／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/balkrishna-doshi.jpg",
-      "notes": "Commons: Balkrishna Doshi | page: B. V. Doshi | original 825x1032 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Balkrishna Doshi | page: B. V. Doshi | original 825x1032 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2752 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FBalkrishna_Doshi.JPG&w=2200&output=jpg"
     },
     {
       "asset_id": "bernini",
@@ -725,88 +720,6 @@
       "attribution_text": "Gian Lorenzo Bernini／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/bernini.jpg",
-      "notes": "Commons: Self Portrait of Gianlorenzo Bernini as young man (1623) label QS:Les,\"Autorretrato\" label QS:Lhu,\"Önarckép\" label QS:Lca,\"Autoretrat\" label QS:Lcy,\"Hunanbortread\" label QS:Lga,\"féinphortráid\" label QS:Lfa,\"چهرهٔ خود\" label QS:Lzh,\"自画像\" label QS:Lda,\"Selvportræt\" label QS:Lro,\"Autoportret\" label QS:Lja,\"自画像\" label QS:Lsk,\"Autoportrét\" label QS:Lhe,\"דיוקן עצמי\" label QS:Lla,\"Effigies sui ipsius\" label QS:Lfi,\"Omakuva\" label QS:Lkk,\"Автопортрет\" label QS:Leo,\"Memportreto\" label QS:Lcs,\"Autoportrét\" label QS:Lbs,\"Autoportret\" label QS:Lit,\"Autoritratto in età giovanile\" label QS:Lfr,\"Autoportrait de Gian Lorenzo Bernini (1623)\" label QS:Lhr,\"Autoportret\" label QS:Luk,\"Автопортрет\" label QS:Lvec,\"Autoritrato\" label QS:Lpt,\"Auto-retrato\" label QS:Lmk,\"Автопортрет\" label QS:Lgl,\"Autorretrato\" label QS:Lsv,\"Självporträtt\" label QS:Llt,\"Autoportretas\" label QS:Lsl,\"Avtoportret\" label QS:Lsr,\"Аутопортрет\" label QS:Lru,\"Автопортрет\" label QS:Lnds,\"Sülvstporträt\" label QS:Lth,\"ภาพเหมือนตนเอง\" label QS:Lpl,\"Autoportret\" label QS:Let,\"Autoportree\" label QS:Lnl,\"Zelfportret\" label QS:Lde,\"Selbstporträt von Gianlorenzo Bernini als junger Mann (1623)\" label QS:Lhy,\"Ինքնապատկեր\" label QS:Lbe,\"Аўтапартрэт\" label QS:Lbg,\"Автопортрет\" label QS:Len,\"Self Portrait of Gianlorenzo Bernini as young man (1623)\" label QS:Lar,\"بورتريه ذاتي\" label QS:Lel,\"Αυτοπροσωπογραφία\" label QS:Lbr,\"Emboltred\" | page: Gian Lorenzo Bernini | original 3485x4532 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
-    },
-    {
-      "asset_id": "bernini-68f76b",
-      "home_shard": "pplimg",
-      "domain": "pplimg.zgjz.org",
-      "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/bernini-68f76b-1280.jpg",
-      "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-1280.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640,
-        1280
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 1280,
-      "default_format": "jpg",
-      "files": [
-        {
-          "name": "bernini-68f76b-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 51436,
-          "sha256": "7fb4f4be6db5152103d154561ae068903d7d2cb5dc99a378632e3d1fd9cc9ff0",
-          "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-640.avif"
-        },
-        {
-          "name": "bernini-68f76b-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 91216,
-          "sha256": "d650184bb2fe7259d80a35da02ef53da953d98c5601e352d3d64b5e2eb566f3d",
-          "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-640.webp"
-        },
-        {
-          "name": "bernini-68f76b-1280.avif",
-          "width": 1280,
-          "format": "avif",
-          "bytes": 297090,
-          "sha256": "ce84039f7d08bf2ed20c859a984ae6c71f0187a06bc0ec904bb19f4e106d0f43",
-          "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-1280.avif"
-        },
-        {
-          "name": "bernini-68f76b-1280.jpg",
-          "width": 1280,
-          "format": "jpg",
-          "bytes": 487023,
-          "sha256": "0d8ff4cbf4a6109e2b9cadeaa374e446599d906b814243edc96dc636eefb005d",
-          "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-1280.jpg"
-        },
-        {
-          "name": "bernini-68f76b-1280.webp",
-          "width": 1280,
-          "format": "webp",
-          "bytes": 537418,
-          "sha256": "91d2ea0dac2e295a5d44cf678497c178b0931b6b58dbfd5683f7b88776b31099",
-          "url": "https://pplimg.zgjz.org/photos/bernini-68f76b-1280.webp"
-        }
-      ],
-      "bytes": 1464183,
-      "asset_type": "photo",
-      "asset_domain": "people",
-      "primary_subject": "person_or_group",
-      "medium": "portrait_or_event",
-      "item_ids": [
-        "bernini"
-      ],
-      "caption_zh": "乔凡尼·洛伦佐·贝尔尼尼肖像。",
-      "caption_en": "Portrait of Gian Lorenzo Bernini.",
-      "creator": "Gian Lorenzo Bernini",
-      "license": "Public domain",
-      "license_url": "",
-      "license_evidence": "assets/license-evidence/bernini-68f76b.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "Gian Lorenzo Bernini／Public domain／Wikimedia Commons",
-      "rights_status": "duplicate",
-      "source_file": "assets/photos/_originals/bernini-68f76b.jpg",
       "notes": "Commons: Self Portrait of Gianlorenzo Bernini as young man (1623) label QS:Les,\"Autorretrato\" label QS:Lhu,\"Önarckép\" label QS:Lca,\"Autoretrat\" label QS:Lcy,\"Hunanbortread\" label QS:Lga,\"féinphortráid\" label QS:Lfa,\"چهرهٔ خود\" label QS:Lzh,\"自画像\" label QS:Lda,\"Selvportræt\" label QS:Lro,\"Autoportret\" label QS:Lja,\"自画像\" label QS:Lsk,\"Autoportrét\" label QS:Lhe,\"דיוקן עצמי\" label QS:Lla,\"Effigies sui ipsius\" label QS:Lfi,\"Omakuva\" label QS:Lkk,\"Автопортрет\" label QS:Leo,\"Memportreto\" label QS:Lcs,\"Autoportrét\" label QS:Lbs,\"Autoportret\" label QS:Lit,\"Autoritratto in età giovanile\" label QS:Lfr,\"Autoportrait de Gian Lorenzo Bernini (1623)\" label QS:Lhr,\"Autoportret\" label QS:Luk,\"Автопортрет\" label QS:Lvec,\"Autoritrato\" label QS:Lpt,\"Auto-retrato\" label QS:Lmk,\"Автопортрет\" label QS:Lgl,\"Autorretrato\" label QS:Lsv,\"Självporträtt\" label QS:Llt,\"Autoportretas\" label QS:Lsl,\"Avtoportret\" label QS:Lsr,\"Аутопортрет\" label QS:Lru,\"Автопортрет\" label QS:Lnds,\"Sülvstporträt\" label QS:Lth,\"ภาพเหมือนตนเอง\" label QS:Lpl,\"Autoportret\" label QS:Let,\"Autoportree\" label QS:Lnl,\"Zelfportret\" label QS:Lde,\"Selbstporträt von Gianlorenzo Bernini als junger Mann (1623)\" label QS:Lhy,\"Ինքնապատկեր\" label QS:Lbe,\"Аўтапартрэт\" label QS:Lbg,\"Автопортрет\" label QS:Len,\"Self Portrait of Gianlorenzo Bernini as young man (1623)\" label QS:Lar,\"بورتريه ذاتي\" label QS:Lel,\"Αυτοπροσωπογραφία\" label QS:Lbr,\"Emboltred\" | page: Gian Lorenzo Bernini | original 3485x4532 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
     },
     {
@@ -896,26 +809,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/carlo-scarpa-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-640.jpg",
+      "path": "photos/carlo-scarpa-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "carlo-scarpa-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 52152,
-          "sha256": "48e17111f7c61f4dd5cec2ccfcf62dd4bfcdaa86e99a8fa55a67e3cdd3990709",
+          "bytes": 40500,
+          "sha256": "9cae2eb8589e8a02eeeeef0520f6220e58008c096f3e1dde1516b1649564b337",
           "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-640.avif"
         },
         {
@@ -930,12 +844,36 @@
           "name": "carlo-scarpa-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 80678,
-          "sha256": "9239206a56db250c5db453bdb3c31af305ecfeace9c7e1af6fccb7b9c5cc74dd",
+          "bytes": 68834,
+          "sha256": "9cf6ac9021dabad7c98d9e8a5730a443f9795abbd82db22b841302767f7666c2",
           "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-640.webp"
+        },
+        {
+          "name": "carlo-scarpa-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 177735,
+          "sha256": "9f7b3bdbbc43a87fd31f4e7fe2ccaa428d5ea5c6cabada596d562b0ba6bdeb64",
+          "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-1280.avif"
+        },
+        {
+          "name": "carlo-scarpa-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 271663,
+          "sha256": "f9a8c59dffc26d7e449d24dc2cc8db405c9509d269697c99a068703236baaca5",
+          "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-1280.jpg"
+        },
+        {
+          "name": "carlo-scarpa-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 278752,
+          "sha256": "967b25c51ec7a109a655d31a187b77f3feb15abfefb0f186a3153706d4cf605c",
+          "url": "https://pplimg.zgjz.org/photos/carlo-scarpa-1280.webp"
         }
       ],
-      "bytes": 196166,
+      "bytes": 900820,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -954,25 +892,27 @@
       "attribution_text": "Mario De Biasi (Mondadori Publishers)／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/carlo-scarpa.jpg",
-      "notes": "Commons: Carlo Scarpa 1954 | page: Carlo Scarpa | original 773x676 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Carlo Scarpa 1954 | page: Carlo Scarpa | original 773x676 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1924 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F13%2FCarlo_Scarpa_1954.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "charles-correa",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/charles-correa-484.jpg",
-      "url": "https://pplimg.zgjz.org/photos/charles-correa-484.jpg",
+      "path": "photos/charles-correa-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/charles-correa-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        484
+        484,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 484,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -998,9 +938,49 @@
           "bytes": 16030,
           "sha256": "ba6a146d1d6ee854bae576ead10d3d7d149e3249719884bc1db668db01caa227",
           "url": "https://pplimg.zgjz.org/photos/charles-correa-484.webp"
+        },
+        {
+          "name": "charles-correa-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 23201,
+          "sha256": "a46d9bc721a1f87c820bd2c30fbcb142732c3026dda08b4542677defc9a58d46",
+          "url": "https://pplimg.zgjz.org/photos/charles-correa-640.avif"
+        },
+        {
+          "name": "charles-correa-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 22314,
+          "sha256": "0bfe7f22f25088a99be95ddde056c43a23da1a5f552c798180b4097e5e325619",
+          "url": "https://pplimg.zgjz.org/photos/charles-correa-640.webp"
+        },
+        {
+          "name": "charles-correa-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 59845,
+          "sha256": "86515b0450b7a3c7a75c9934658b7b3c8daba5a20ba9ddad002922a044745770",
+          "url": "https://pplimg.zgjz.org/photos/charles-correa-1280.avif"
+        },
+        {
+          "name": "charles-correa-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 129516,
+          "sha256": "6e0fc8b9c571236f1d12e138411a9a538b7e50c49f0a34ed8de1265d9a124d63",
+          "url": "https://pplimg.zgjz.org/photos/charles-correa-1280.jpg"
+        },
+        {
+          "name": "charles-correa-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 62492,
+          "sha256": "f5dbe2f4cc0b460c9e6aaac547ffbda391582e109c32882cceeb5c729196f3ff",
+          "url": "https://pplimg.zgjz.org/photos/charles-correa-1280.webp"
         }
       ],
-      "bytes": 63444,
+      "bytes": 360812,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1019,33 +999,34 @@
       "attribution_text": "摄影：Dipz99／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/charles-correa.jpg",
-      "notes": "Commons: Charles Correa | page: Charles Correa | original 484x597 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Charles Correa | page: Charles Correa | original 484x597 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2714 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6b%2FCharles_Correa.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "christopher-wren",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/christopher-wren-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/christopher-wren-640.jpg",
+      "path": "photos/christopher-wren-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/christopher-wren-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "christopher-wren-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 26465,
-          "sha256": "598d5a927b7c29b6c6d7022d878a8cfbd3e0003946a66092cc0f62e1cd8159e5",
+          "bytes": 21725,
+          "sha256": "94d8f4e7a34267305a2862a934fde160936d811ac4fddf499615570a92f34962",
           "url": "https://pplimg.zgjz.org/photos/christopher-wren-640.avif"
         },
         {
@@ -1060,12 +1041,36 @@
           "name": "christopher-wren-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 24014,
-          "sha256": "33d40c0f8f0abaa0d0a9ca0eda0a55f3b22102620cce9062d7ffce6ff7b1c82b",
+          "bytes": 23762,
+          "sha256": "ec37dfcbd44de7c05c10251df7b295df8947bb53d10239fd1fb897e5c28b0bab",
           "url": "https://pplimg.zgjz.org/photos/christopher-wren-640.webp"
+        },
+        {
+          "name": "christopher-wren-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 61828,
+          "sha256": "bd9d4dae2d8b0b01408b9267a0eda010b4dde6274e435d4c4939539d864151ee",
+          "url": "https://pplimg.zgjz.org/photos/christopher-wren-1280.avif"
+        },
+        {
+          "name": "christopher-wren-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 129494,
+          "sha256": "21c41dc0119b96d18737a141abbcfe765255681432b1bcaf312537b48437ec8c",
+          "url": "https://pplimg.zgjz.org/photos/christopher-wren-1280.jpg"
+        },
+        {
+          "name": "christopher-wren-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 64306,
+          "sha256": "e1d3808a6948b3e772df29ff81512f2384a87016a1187edf4c0eedc3f4d076bb",
+          "url": "https://pplimg.zgjz.org/photos/christopher-wren-1280.webp"
         }
       ],
-      "bytes": 92945,
+      "bytes": 343581,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1084,7 +1089,7 @@
       "attribution_text": "Godfrey Kneller／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/christopher-wren.jpg",
-      "notes": "Commons: Sir Christopher Wren title QS:P1476,en:\"Sir Christopher Wren \" label QS:Len,\"Sir Christopher Wren \" label QS:Lmk,\"Портрет на Сер Кристофер Рен\" | page: Christopher Wren | original 1206x1536 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Sir Christopher Wren title QS:P1476,en:\"Sir Christopher Wren \" label QS:Len,\"Sir Christopher Wren \" label QS:Lmk,\"Портрет на Сер Кристофер Рен\" | page: Christopher Wren | original 1206x1536 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2802 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FChristopher_Wren_by_Godfrey_Kneller_1711.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "david-chipperfield",
@@ -1419,18 +1424,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/eugene-viollet-le-duc-566.jpg",
-      "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-566.jpg",
+      "path": "photos/eugene-viollet-le-duc-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        566
+        566,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 566,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -1456,9 +1463,49 @@
           "bytes": 93992,
           "sha256": "7bb2ca7452792eb15f672472c11aed9c12ab610c88502a53a1da8a7f5578ca88",
           "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-566.webp"
+        },
+        {
+          "name": "eugene-viollet-le-duc-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 55998,
+          "sha256": "0a71eef2f362ca260c11d38ec6d7fb097bcf6676162080792ce2e6cfbddff67c",
+          "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-640.avif"
+        },
+        {
+          "name": "eugene-viollet-le-duc-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 76502,
+          "sha256": "f94f1cf1bdda7398f5b6443f6439b94234168a17519328f67339892d0c8ef357",
+          "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-640.webp"
+        },
+        {
+          "name": "eugene-viollet-le-duc-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 157120,
+          "sha256": "e52f1da0bd67490c71510d33c253ac67ba2a6d2f26ebfa144f5466c17d306e3c",
+          "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-1280.avif"
+        },
+        {
+          "name": "eugene-viollet-le-duc-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 285900,
+          "sha256": "e752373778ed27a89f2c710a0487ecb967a95623687f66b5447d712f6c0228a4",
+          "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-1280.jpg"
+        },
+        {
+          "name": "eugene-viollet-le-duc-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 216994,
+          "sha256": "2fe570e7236561a0e3b9a68e59d1003fff1374b9ff9bdb8a0d515990ca165810",
+          "url": "https://pplimg.zgjz.org/photos/eugene-viollet-le-duc-1280.webp"
         }
       ],
-      "bytes": 226498,
+      "bytes": 1019012,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1477,33 +1524,34 @@
       "attribution_text": "Nadar／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/eugene-viollet-le-duc.jpg",
-      "notes": "Commons: Eugene viollet le duc | page: Eugène Viollet-le-Duc | original 566x778 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Eugene viollet le duc | page: Eugène Viollet-le-Duc | original 566x778 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3024 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FEugene_viollet_le_duc.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "frank-gehry",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/frank-gehry-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/frank-gehry-640.jpg",
+      "path": "photos/frank-gehry-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/frank-gehry-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "frank-gehry-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 35713,
-          "sha256": "c7efbe470e0fadfd7fcd8ca68c840272e026726a40d86de487455621a7b4a5cd",
+          "bytes": 27857,
+          "sha256": "fb192daf8df5473d86f0458cf63c4f8da0c9cd11512721390eb530664a094c9d",
           "url": "https://pplimg.zgjz.org/photos/frank-gehry-640.avif"
         },
         {
@@ -1518,12 +1566,36 @@
           "name": "frank-gehry-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 33504,
-          "sha256": "00e4616dd619b99c524a2bba4d93bcaeef0f25bbbf7ee01d6530d1acbf7aac70",
+          "bytes": 32310,
+          "sha256": "59966cf93c3868ac61ae8c3d7454833552d44710883cd42ba037f907bacdb3c7",
           "url": "https://pplimg.zgjz.org/photos/frank-gehry-640.webp"
+        },
+        {
+          "name": "frank-gehry-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 84678,
+          "sha256": "dc7a0949fa261563da786dd50e5238a78c0a52d6bc06b3f471d21bec139cc978",
+          "url": "https://pplimg.zgjz.org/photos/frank-gehry-1280.avif"
+        },
+        {
+          "name": "frank-gehry-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 176930,
+          "sha256": "0f0e775eee61c94912838992937f2716d5210c5d471610686d66dd270e38698e",
+          "url": "https://pplimg.zgjz.org/photos/frank-gehry-1280.jpg"
+        },
+        {
+          "name": "frank-gehry-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 94156,
+          "sha256": "3bc34a192d9881795d21b05f7b205dee0a8eac21e0d55efebfa3b57aa9d08494",
+          "url": "https://pplimg.zgjz.org/photos/frank-gehry-1280.webp"
         }
       ],
-      "bytes": 124904,
+      "bytes": 471618,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1542,72 +1614,7 @@
       "attribution_text": "摄影：Eric Richardson／CC BY 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/frank-gehry.jpg",
-      "notes": "Commons: Frank Gehry 2006 | page: Commons search | original 960x1280 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
-    },
-    {
-      "asset_id": "frank-gehry-50b0ad",
-      "home_shard": "pplimg",
-      "domain": "pplimg.zgjz.org",
-      "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/frank-gehry-50b0ad-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/frank-gehry-50b0ad-640.jpg",
-      "shard_dir": "photos",
-      "widths": [
-        640
-      ],
-      "formats": [
-        "avif",
-        "jpg",
-        "webp"
-      ],
-      "default_width": 640,
-      "default_format": "jpg",
-      "files": [
-        {
-          "name": "frank-gehry-50b0ad-640.avif",
-          "width": 640,
-          "format": "avif",
-          "bytes": 35713,
-          "sha256": "c7efbe470e0fadfd7fcd8ca68c840272e026726a40d86de487455621a7b4a5cd",
-          "url": "https://pplimg.zgjz.org/photos/frank-gehry-50b0ad-640.avif"
-        },
-        {
-          "name": "frank-gehry-50b0ad-640.jpg",
-          "width": 640,
-          "format": "jpg",
-          "bytes": 55687,
-          "sha256": "9c0eac64862b54dbf6f349eacaf0d5d3e49f8e60c7881fa87915cde2fdf35dc9",
-          "url": "https://pplimg.zgjz.org/photos/frank-gehry-50b0ad-640.jpg"
-        },
-        {
-          "name": "frank-gehry-50b0ad-640.webp",
-          "width": 640,
-          "format": "webp",
-          "bytes": 33504,
-          "sha256": "00e4616dd619b99c524a2bba4d93bcaeef0f25bbbf7ee01d6530d1acbf7aac70",
-          "url": "https://pplimg.zgjz.org/photos/frank-gehry-50b0ad-640.webp"
-        }
-      ],
-      "bytes": 124904,
-      "asset_type": "photo",
-      "asset_domain": "people",
-      "primary_subject": "person_or_group",
-      "medium": "portrait_or_event",
-      "item_ids": [
-        "frank-gehry"
-      ],
-      "caption_zh": "弗兰克·盖里肖像（2006年）。弗兰克·盖里是加拿大出生的美国建筑师，以将建筑视为艺术、运用雕塑般体量和非传统材料著称。1962年他在洛杉矶创立事务所，他的作品常以链式围栏、看似未完成的表面和雕塑般空间回应场所与使用需求。圣莫尼卡自宅、毕尔巴鄂古根海姆博物馆与洛杉矶迪士尼音乐厅是不同阶段的代表。",
-      "caption_en": "Portrait of Frank Gehry.",
-      "creator": "Eric Richardson",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "license_evidence": "assets/license-evidence/frank-gehry-50b0ad.txt",
-      "commercial_use": "yes",
-      "modification": "yes",
-      "attribution_text": "摄影：Eric Richardson／CC BY 2.0／Wikimedia Commons",
-      "rights_status": "duplicate",
-      "source_file": "assets/photos/_originals/frank-gehry-50b0ad.jpg",
-      "notes": "Commons: Frank Gehry 2006 | page: Commons search | original 960x1280 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Frank Gehry 2006 | page: Commons search | original 960x1280 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2933 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FFrank_Gehry_2006.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "fumihiko-maki",
@@ -1696,18 +1703,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/gerrit-rietveld-a6979d-445.jpg",
-      "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-445.jpg",
+      "path": "photos/gerrit-rietveld-a6979d-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        445
+        445,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 445,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -1733,9 +1742,49 @@
           "bytes": 13184,
           "sha256": "0c831c3d9ed370f5e5797551242dc504c9e58c2500b4ca310f73acd3f961e2f8",
           "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-445.webp"
+        },
+        {
+          "name": "gerrit-rietveld-a6979d-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 17465,
+          "sha256": "8eb5de066bfcc70192ed44401d7839dde0c106bc512061d292fa4a829aff186c",
+          "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-640.avif"
+        },
+        {
+          "name": "gerrit-rietveld-a6979d-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 19774,
+          "sha256": "45731073074b07c395357a5a0ff71e39ff9f69801f961073356e8845973d0a8d",
+          "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-640.webp"
+        },
+        {
+          "name": "gerrit-rietveld-a6979d-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 38541,
+          "sha256": "21ebd304c466cd6ed80bf0df6ecef0e79ff8b51488f6fbc93759ecad650c3307",
+          "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-1280.avif"
+        },
+        {
+          "name": "gerrit-rietveld-a6979d-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 106259,
+          "sha256": "8aba07b3415138c4f1ed00bd8c7f8bb17dbe18790a94318c5dc491d1a9f7cb1f",
+          "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-1280.jpg"
+        },
+        {
+          "name": "gerrit-rietveld-a6979d-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 47980,
+          "sha256": "d7b86fb0a861c8131d27a5fde9c3dffd262d64d815a8dac4e101ba276ff17926",
+          "url": "https://pplimg.zgjz.org/photos/gerrit-rietveld-a6979d-1280.webp"
         }
       ],
-      "bytes": 49658,
+      "bytes": 279677,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1754,7 +1803,7 @@
       "attribution_text": "摄影：Oscar at Dutch Wikipedia／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/gerrit-rietveld-a6979d.jpg",
-      "notes": "Commons: Gerrit Thomas Rietveld | page: Gerrit Rietveld | original 445x557 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Gerrit Thomas Rietveld | page: Gerrit Rietveld | original 445x557 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2754 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FGerrit_Thomas_Rietveld.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "gustave-eiffel",
@@ -1843,26 +1892,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/hassan-fathy-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/hassan-fathy-640.jpg",
+      "path": "photos/hassan-fathy-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/hassan-fathy-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "hassan-fathy-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 48824,
-          "sha256": "64dd6814b56bef4c981575a31c51ef1107abdaa773990f248aab2965b31dc0b7",
+          "bytes": 37522,
+          "sha256": "ad44ba5d1eed8832d1a8a9a81d2564312f1b0cf4faa44c7c20149ecab5782148",
           "url": "https://pplimg.zgjz.org/photos/hassan-fathy-640.avif"
         },
         {
@@ -1877,12 +1927,36 @@
           "name": "hassan-fathy-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 53324,
-          "sha256": "26fd98690bedb59ba8fb1f72925641a4f114c6eb82ded272babd629ece3febc5",
+          "bytes": 51012,
+          "sha256": "9bac17e9ecd5c61926e6765aaab831ea8e14d1135315bd0aae1d47f12695e73d",
           "url": "https://pplimg.zgjz.org/photos/hassan-fathy-640.webp"
+        },
+        {
+          "name": "hassan-fathy-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 85593,
+          "sha256": "a07b7d6f8a62c787b9764f47574ad4e2dd1f993576da1087a2b7db038d1be64b",
+          "url": "https://pplimg.zgjz.org/photos/hassan-fathy-1280.avif"
+        },
+        {
+          "name": "hassan-fathy-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 205724,
+          "sha256": "71d2b856b66fa93865b312c1c2c0211ff14eefbec59375481ad50da932b4f974",
+          "url": "https://pplimg.zgjz.org/photos/hassan-fathy-1280.jpg"
+        },
+        {
+          "name": "hassan-fathy-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 124358,
+          "sha256": "d18c04992c40573589bca232b66169e2881d3117b1a5810815cf5b6e4386f725",
+          "url": "https://pplimg.zgjz.org/photos/hassan-fathy-1280.webp"
         }
       ],
-      "bytes": 173566,
+      "bytes": 575627,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1901,7 +1975,7 @@
       "attribution_text": "摄影：Dimitri Papadimos personal archive with his son Ioannis D.Papadimos／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/hassan-fathy.jpg",
-      "notes": "Commons: Hassan Fathy in Cairo (cropped) | page: Hassan Fathy | original 809x1079 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Hassan Fathy in Cairo (cropped) | page: Hassan Fathy | original 809x1079 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2934 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F19%2FHassan_Fathy_in_Cairo_%2528cropped%2529.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "hendrik-petrus-berlage",
@@ -1927,44 +2001,44 @@
           "name": "hendrik-petrus-berlage-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 50814,
-          "sha256": "c4ee554cdd84a2677264ace52c29acb4956271e13473d87738953857be7d0f6a",
+          "bytes": 45944,
+          "sha256": "b827bae10cce32a5e55f1ec9b6f2e9f7b0fc6da121493a170e122d41acf6a409",
           "url": "https://pplimg.zgjz.org/photos/hendrik-petrus-berlage-640.avif"
         },
         {
           "name": "hendrik-petrus-berlage-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 83636,
-          "sha256": "0be9a6bdbc869babc5e8edab5c63dbc5dc347e69c33f7065a8b11d977b0071d5",
+          "bytes": 84132,
+          "sha256": "f24eb428c569f2a585a3b47b82dfeb8828b04b17355b3894c60e6550f1113b90",
           "url": "https://pplimg.zgjz.org/photos/hendrik-petrus-berlage-640.webp"
         },
         {
           "name": "hendrik-petrus-berlage-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 203672,
-          "sha256": "2546539cadc27a60b31c37d430fed417ffb3c6161ea770864357ff08bb64788b",
+          "bytes": 182234,
+          "sha256": "4d8471eaaf2ad12a0387a348dddf9369acf7488ac5416121677f25c0cc653837",
           "url": "https://pplimg.zgjz.org/photos/hendrik-petrus-berlage-1280.avif"
         },
         {
           "name": "hendrik-petrus-berlage-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 291091,
-          "sha256": "9c52fa55b10863201c3fcfb9c2cb2f99908a51428e07fd8343057f8aebe0885b",
+          "bytes": 294301,
+          "sha256": "e01b2f04203a69ad710c594d5eb8e2bfdb29979850b41cc1fcee40a82cdd0719",
           "url": "https://pplimg.zgjz.org/photos/hendrik-petrus-berlage-1280.jpg"
         },
         {
           "name": "hendrik-petrus-berlage-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 301148,
-          "sha256": "ff88905f59ed59be0587d8e6db73f00e111bfd9281c29f2fab14f4598b13e79f",
+          "bytes": 338746,
+          "sha256": "c790b52fc747dc8db3b8d4093b82b78604bf9e7f0c37b79b7d8af89fa72a44a2",
           "url": "https://pplimg.zgjz.org/photos/hendrik-petrus-berlage-1280.webp"
         }
       ],
-      "bytes": 930361,
+      "bytes": 945357,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -1983,7 +2057,7 @@
       "attribution_text": "Unknown photographer／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/hendrik-petrus-berlage.jpg",
-      "notes": "Commons: Architect en stedenbouwkundige dr. H. P. Berlage in de werkkamer, 1927 | page: Commons search | original 1499x1097 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Architect en stedenbouwkundige dr. H. P. Berlage in de werkkamer, 1927 | page: Commons search | original 1499x1097 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1610 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fcb%2FArchitect_en_stedenbouwkundige_dr._H._P._Berlage_in_de_werkkamer%252C_1927.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "hossein-amanat",
@@ -2501,44 +2575,44 @@
           "name": "kenzo-tange-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 46454,
-          "sha256": "2d6e9357f80fae32dc5846b3b0f8e55f8396facc4bfa88dab95fd19ae6be4ef1",
+          "bytes": 35171,
+          "sha256": "def6a388a4348520a8f6a3bc869dee7d805d342c6da51a8df8e3ddb1364021e6",
           "url": "https://pplimg.zgjz.org/photos/kenzo-tange-640.avif"
         },
         {
           "name": "kenzo-tange-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 50782,
-          "sha256": "8be7f8fe759a657ebcaca2ffe1bc5e23f31bf522df0f31b70a20d2a9d6945f9e",
+          "bytes": 49880,
+          "sha256": "eb952ce30e2669c885f9556c50e2e2ea56187afc24e77b216cc23bb19fdf8a8c",
           "url": "https://pplimg.zgjz.org/photos/kenzo-tange-640.webp"
         },
         {
           "name": "kenzo-tange-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 183214,
-          "sha256": "0f8fe615e675fdb8320b159eb12a25fb2081174eb33829d45e7e0b4e15ef7806",
+          "bytes": 132743,
+          "sha256": "4b51e2364aeae513f9c43ca5556ce7020db85ea9958bba0cf8d8e35c72cdcabb",
           "url": "https://pplimg.zgjz.org/photos/kenzo-tange-1280.avif"
         },
         {
           "name": "kenzo-tange-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 291856,
-          "sha256": "3c51b837de39e3b65cc1dfdebb96cca37d97a1b098314b5cb24b109c6a05f6c8",
+          "bytes": 266178,
+          "sha256": "b87f483e848eeda5aaa5a20fd84bfa8aeebee838067b9aae4da2289f6e6f9fdb",
           "url": "https://pplimg.zgjz.org/photos/kenzo-tange-1280.jpg"
         },
         {
           "name": "kenzo-tange-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 184818,
-          "sha256": "a38a7af22441bc4121d4d4edec4e9b6504efcf3dc012e795d036db608598b26e",
+          "bytes": 162354,
+          "sha256": "f0539b2f8e85edea25e6e2dd048591731f87dac44004d54a6557923c3dfb5270",
           "url": "https://pplimg.zgjz.org/photos/kenzo-tange-1280.webp"
         }
       ],
-      "bytes": 757124,
+      "bytes": 646326,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -2557,7 +2631,7 @@
       "attribution_text": "摄影：Hans van Dijk for Anefo／CC BY-SA 3.0 nl／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/kenzo-tange.jpg",
-      "notes": "Commons: Kenzo Tange 1981 | page: Commons search | original 1296x2080 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Kenzo Tange 1981 | page: Commons search | original 1296x2080 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3531 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F42%2FKenzo_Tange_1981.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "kim-swoo-geun",
@@ -2646,26 +2720,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/kris-yao-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/kris-yao-640.jpg",
+      "path": "photos/kris-yao-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/kris-yao-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "kris-yao-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 57272,
-          "sha256": "ef5b27f6a2a93c27bc67189120bfbdedff196fa1a1f5f62e4641ff1409d1ac9f",
+          "bytes": 47855,
+          "sha256": "963377c4ffc4e40d5e9138b4cc5712399b4d0b02a1eb97b2da2b265d6383c2cd",
           "url": "https://pplimg.zgjz.org/photos/kris-yao-640.avif"
         },
         {
@@ -2680,12 +2755,36 @@
           "name": "kris-yao-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 73864,
-          "sha256": "167cc731b407a37549385c9542fd0f41c01b606cf72f41999c2dfd7eae61e887",
+          "bytes": 69622,
+          "sha256": "2003f0e97db597994d3dba11bef064834d8500a136263d8bd708bd9eff9a6550",
           "url": "https://pplimg.zgjz.org/photos/kris-yao-640.webp"
+        },
+        {
+          "name": "kris-yao-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 152193,
+          "sha256": "b3f2dd24406ae0b846bd96a54f3bdbb298fdde4f89db7765cd878476a883434c",
+          "url": "https://pplimg.zgjz.org/photos/kris-yao-1280.avif"
+        },
+        {
+          "name": "kris-yao-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 270599,
+          "sha256": "a26c655ff2cff13deaeb18588287974f0c82ac75a2ad7690c6cf0b3006629d98",
+          "url": "https://pplimg.zgjz.org/photos/kris-yao-1280.jpg"
+        },
+        {
+          "name": "kris-yao-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 223534,
+          "sha256": "8d245b1e03f146a1eab31c6c4bca12e9071da4b7a8d3aaed43d9c0ccb41fab2a",
+          "url": "https://pplimg.zgjz.org/photos/kris-yao-1280.webp"
         }
       ],
-      "bytes": 209171,
+      "bytes": 841838,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -2704,33 +2803,34 @@
       "attribution_text": "摄影：準建築人手札網站／CC BY 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/kris-yao.jpg",
-      "notes": "Commons: Kris Yao 20070828 | page: Kris Yao | original 1005x1132 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Kris Yao 20070828 | page: Kris Yao | original 1005x1132 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2478 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F14%2FKris_Yao_20070828.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "laurie-baker",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/laurie-baker-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/laurie-baker-640.jpg",
+      "path": "photos/laurie-baker-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/laurie-baker-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "laurie-baker-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 50038,
-          "sha256": "10d8a73e97875132946d6212ba6c92f309b88e8e7bf59d81f4cf9e4d47cf7209",
+          "bytes": 41320,
+          "sha256": "81561b1f3a51b6217d3b94f2da7ce707c5207cea8a6611f4459e92550951519d",
           "url": "https://pplimg.zgjz.org/photos/laurie-baker-640.avif"
         },
         {
@@ -2745,12 +2845,36 @@
           "name": "laurie-baker-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 76018,
-          "sha256": "a2adb9fc646e970b49b2f2eb1e9faba63c06cbc63ee84c14ff83dc8eefe24ba8",
+          "bytes": 73666,
+          "sha256": "1c0a21e458d35955853d29e40e1de69a187caf4d6c3b5ce730acad669055195b",
           "url": "https://pplimg.zgjz.org/photos/laurie-baker-640.webp"
+        },
+        {
+          "name": "laurie-baker-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 95616,
+          "sha256": "31f79e5486384de29adf2e584d2bcdabb6f1defe0c91cc9a73a0b4bc9326628a",
+          "url": "https://pplimg.zgjz.org/photos/laurie-baker-1280.avif"
+        },
+        {
+          "name": "laurie-baker-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 252050,
+          "sha256": "092817617e685add4eb4afe8faba68c0022836f95372b47835c2d62d64651b53",
+          "url": "https://pplimg.zgjz.org/photos/laurie-baker-1280.jpg"
+        },
+        {
+          "name": "laurie-baker-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 155022,
+          "sha256": "edec3146565087f9ddd915fc36782f749e4293e9d2b7988024f1bbbcf74b83ba",
+          "url": "https://pplimg.zgjz.org/photos/laurie-baker-1280.webp"
         }
       ],
-      "bytes": 221607,
+      "bytes": 713225,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -2769,7 +2893,7 @@
       "attribution_text": "摄影：Sreedharantp at Malayalam Wikipedia／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/laurie-baker.jpg",
-      "notes": "Commons: Backer | page: Laurie Baker | original 1189x1303 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Backer | page: Laurie Baker | original 1189x1303 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2411 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe6%2FBacker.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "le-corbusier-foundation",
@@ -2795,44 +2919,44 @@
           "name": "le-corbusier-foundation-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 23002,
-          "sha256": "e7bd6fbd65cdeb270b76f648d78ce58a6575e9f7cea7fa546ff8c45a9a1c1bda",
+          "bytes": 17644,
+          "sha256": "8951fb34db0dee9ffbbf5ce6c7fab60c7c5b1eaec193311d533062f8a06b3016",
           "url": "https://pplimg.zgjz.org/photos/le-corbusier-foundation-640.avif"
         },
         {
           "name": "le-corbusier-foundation-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 23154,
-          "sha256": "77a9ce481046231694eb8e5d9d883b6cc570cdbb6e293b1c0ac6ce3e0dacc351",
+          "bytes": 21586,
+          "sha256": "9ee55c9de9a259824f24d4b61055ab03ab11a52b2ae5c8a4181f5096b2903372",
           "url": "https://pplimg.zgjz.org/photos/le-corbusier-foundation-640.webp"
         },
         {
           "name": "le-corbusier-foundation-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 105777,
-          "sha256": "efb60236a8ac6b437d73c9aa10d9b4f18740d290f6d673dbe902dfd36e2bb82a",
+          "bytes": 70437,
+          "sha256": "8838f1b18dd2d0bf01ef1c0b013c6072045112c4e73209504dbd8f0d26522bb2",
           "url": "https://pplimg.zgjz.org/photos/le-corbusier-foundation-1280.avif"
         },
         {
           "name": "le-corbusier-foundation-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 167578,
-          "sha256": "ddf640558db118c0370c4d6b772c609217cd1fee9fd559bb390f5fcc5f292ddd",
+          "bytes": 148612,
+          "sha256": "53362d5e6f5e6720aba87327488e69c0a1ffef32abed6defa72b2af3f984f2bf",
           "url": "https://pplimg.zgjz.org/photos/le-corbusier-foundation-1280.jpg"
         },
         {
           "name": "le-corbusier-foundation-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 102818,
-          "sha256": "76046be7ccf700553611bef0f6efffe4eccbcdf8ade7698ce68769b50da907ff",
+          "bytes": 91542,
+          "sha256": "a34655c98b77cd54f15202063c4882b9312c26fcf11fb145588df92c950cd1db",
           "url": "https://pplimg.zgjz.org/photos/le-corbusier-foundation-1280.webp"
         }
       ],
-      "bytes": 422329,
+      "bytes": 349821,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -2851,7 +2975,7 @@
       "attribution_text": "Joop van Bilsen for Anefo／CC0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/le-corbusier-foundation.jpg",
-      "notes": "Commons: Le Corbusier (1964) | page: Commons search | original 1400x1400 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Le Corbusier (1964) | page: Commons search | original 1400x1400 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2200 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc8%2FLe_Corbusier_%25281964%2529.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "li-hu",
@@ -3022,18 +3146,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/liang-sicheng-580.jpg",
-      "url": "https://pplimg.zgjz.org/photos/liang-sicheng-580.jpg",
+      "path": "photos/liang-sicheng-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/liang-sicheng-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        580
+        580,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 580,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -3059,9 +3185,49 @@
           "bytes": 20650,
           "sha256": "67648be15ddd6425580b61e35a0d0cd75ae0105312cfb12d4555374fa4a29b93",
           "url": "https://pplimg.zgjz.org/photos/liang-sicheng-580.webp"
+        },
+        {
+          "name": "liang-sicheng-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 17493,
+          "sha256": "ec5f9ef9210400d7bdf2a193e9036602d75b3a2a46a20f8a51884aa2631faaf0",
+          "url": "https://pplimg.zgjz.org/photos/liang-sicheng-640.avif"
+        },
+        {
+          "name": "liang-sicheng-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 21658,
+          "sha256": "a39f41667829421912c8e2ec02e92e6960966df913e3a27b363e9e90767ddae3",
+          "url": "https://pplimg.zgjz.org/photos/liang-sicheng-640.webp"
+        },
+        {
+          "name": "liang-sicheng-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 37861,
+          "sha256": "9440bff1d3f366403f7d717dd3c0e6c45635df5bb7ffd774bfbf32a0e9409ca8",
+          "url": "https://pplimg.zgjz.org/photos/liang-sicheng-1280.avif"
+        },
+        {
+          "name": "liang-sicheng-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 95474,
+          "sha256": "14fd2294cd6bf653d6a2f7ac15552f0e7212a36770422e1ca407a56cf3ee573b",
+          "url": "https://pplimg.zgjz.org/photos/liang-sicheng-1280.jpg"
+        },
+        {
+          "name": "liang-sicheng-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 49134,
+          "sha256": "6e9e1214be0ce4d2b9bf831655bf3afe63f683add1ea9b10411be616c80fd231",
+          "url": "https://pplimg.zgjz.org/photos/liang-sicheng-1280.webp"
         }
       ],
-      "bytes": 72010,
+      "bytes": 293630,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3080,33 +3246,34 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/liang-sicheng.jpg",
-      "notes": "Commons: Liang Sicheng1 | page: Liang Sicheng | original 580x556 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Liang Sicheng1 | page: Liang Sicheng | original 580x556 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2109 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F77%2FLiang_Sicheng1.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "lin-huiyin",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/lin-huiyin-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/lin-huiyin-640.jpg",
+      "path": "photos/lin-huiyin-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/lin-huiyin-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "lin-huiyin-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 19018,
-          "sha256": "b6ae2a1135acd424631a199a072e78353d7a39d332f0001344341645f3fb5e49",
+          "bytes": 13684,
+          "sha256": "6c3403456d2f3c1611db5ad4810d25d4be39f59e437713fbb0954a881d3bb5b8",
           "url": "https://pplimg.zgjz.org/photos/lin-huiyin-640.avif"
         },
         {
@@ -3121,12 +3288,36 @@
           "name": "lin-huiyin-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 17896,
-          "sha256": "642b2192a0f1a5952391f355d151246092db5f2deac9aae87ae86df9d4a1d3a7",
+          "bytes": 17546,
+          "sha256": "25b8effc04292c2acb44d6bc984d01e6cfef4fb24abb7416fbac9ef046a507d0",
           "url": "https://pplimg.zgjz.org/photos/lin-huiyin-640.webp"
+        },
+        {
+          "name": "lin-huiyin-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 37386,
+          "sha256": "74d91148430b609dbed2e15da53951936dcac66278372543a77204fc57882d95",
+          "url": "https://pplimg.zgjz.org/photos/lin-huiyin-1280.avif"
+        },
+        {
+          "name": "lin-huiyin-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 121227,
+          "sha256": "1fba0741dfc9483574eea84ad3f3120112eba340202eb730fd279101c10b0823",
+          "url": "https://pplimg.zgjz.org/photos/lin-huiyin-1280.jpg"
+        },
+        {
+          "name": "lin-huiyin-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 48678,
+          "sha256": "7df6010dc8eed841966c2f4f74905a043814ecf1b0ac0be05274206b31100178",
+          "url": "https://pplimg.zgjz.org/photos/lin-huiyin-1280.webp"
         }
       ],
-      "bytes": 73977,
+      "bytes": 275584,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3145,7 +3336,7 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/lin-huiyin.jpg",
-      "notes": "Commons: Lin Huiyin portrait | page: Lin Huiyin | original 804x1280 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Lin Huiyin portrait | page: Lin Huiyin | original 804x1280 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3502 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FLin_Huiyin_portrait.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "liu-jiakun",
@@ -3234,18 +3425,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/louis-kahn-480.jpg",
-      "url": "https://pplimg.zgjz.org/photos/louis-kahn-480.jpg",
+      "path": "photos/louis-kahn-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/louis-kahn-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        480
+        480,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 480,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -3271,9 +3464,49 @@
           "bytes": 59324,
           "sha256": "b332bc47baf41b67c204ce8246f65c45a6543cc5228395b9ea1521ff621a7a81",
           "url": "https://pplimg.zgjz.org/photos/louis-kahn-480.webp"
+        },
+        {
+          "name": "louis-kahn-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 53534,
+          "sha256": "90457146b047233b9a50e66db15cdb0ee112edec006309d79c6b9cd8eee13393",
+          "url": "https://pplimg.zgjz.org/photos/louis-kahn-640.avif"
+        },
+        {
+          "name": "louis-kahn-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 71016,
+          "sha256": "d29dc27d35dc32cc84a27d2827d73fd86168bf5be9ef18fa9e1daca4aad1b2fc",
+          "url": "https://pplimg.zgjz.org/photos/louis-kahn-640.webp"
+        },
+        {
+          "name": "louis-kahn-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 104790,
+          "sha256": "0a8e97b6a99d8568d58f57f828c75ed6c897c949a73b512751e9cfeab549ec87",
+          "url": "https://pplimg.zgjz.org/photos/louis-kahn-1280.avif"
+        },
+        {
+          "name": "louis-kahn-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 236724,
+          "sha256": "ad58ab52b790411ed0c9ebc60a8fd0ef2b20b2d04cc787b6f12c5d160eecb547",
+          "url": "https://pplimg.zgjz.org/photos/louis-kahn-1280.jpg"
+        },
+        {
+          "name": "louis-kahn-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 164230,
+          "sha256": "8108ef0041c4556851c1e2fed7a98ca0ccc63fb73dc45ea5c0d10d609ff82cfe",
+          "url": "https://pplimg.zgjz.org/photos/louis-kahn-1280.webp"
         }
       ],
-      "bytes": 164449,
+      "bytes": 794743,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3292,7 +3525,7 @@
       "attribution_text": "摄影：Francalb89／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/louis-kahn.jpg",
-      "notes": "Commons: LouisKahn | page: Louis Kahn | original 480x750 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: LouisKahn | page: Louis Kahn | original 480x750 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3438 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FLouisKahn.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "louis-sullivan",
@@ -3513,44 +3746,44 @@
           "name": "michelangelo-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 59911,
-          "sha256": "a70707a6911be1d97c7925e157c699fa5d7f919e98c16ae58df6dd73681a1fbb",
+          "bytes": 54142,
+          "sha256": "71e70f34120add20efca50c226bc6d34c2d6b824b3198b9d529a39cd56836161",
           "url": "https://pplimg.zgjz.org/photos/michelangelo-640.avif"
         },
         {
           "name": "michelangelo-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 70690,
-          "sha256": "34199f7de6344279de7450b759bb6c7423eec156575ca750780e4ff3104536a2",
+          "bytes": 67848,
+          "sha256": "6a0a0b33a2fcfb417b32db656cbbb727425a252f4315b567686c4c402613dc08",
           "url": "https://pplimg.zgjz.org/photos/michelangelo-640.webp"
         },
         {
           "name": "michelangelo-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 228686,
-          "sha256": "4672c313b439de5d9e152fb324aa6dc980643663c184ea60243c97816be70ba3",
+          "bytes": 198192,
+          "sha256": "eacd3d81f2e409c5471cdfbcf6f6a76d9bf60d69efe74a2f3021f1acbe3dd362",
           "url": "https://pplimg.zgjz.org/photos/michelangelo-1280.avif"
         },
         {
           "name": "michelangelo-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 304690,
-          "sha256": "250cf869dc3e66c97e7f9ea258c3bb9199406e0c26c7ee5ff484b0e3c7fdf83b",
+          "bytes": 296679,
+          "sha256": "6f09412e2735af26e5b5e713d188a37a75d27b27b6f956f5d6c7b2a35d35d8b1",
           "url": "https://pplimg.zgjz.org/photos/michelangelo-1280.jpg"
         },
         {
           "name": "michelangelo-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 248388,
-          "sha256": "86d7f86f2626867a6cfeb5a599925ed87c3f41a83de21621037f7f924e51f4dd",
+          "bytes": 232776,
+          "sha256": "db5328e9c5624728d4f507c20e43fe5206447f1d486842abdbe372ce88beab4a",
           "url": "https://pplimg.zgjz.org/photos/michelangelo-1280.webp"
         }
       ],
-      "bytes": 912365,
+      "bytes": 849637,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3569,7 +3802,7 @@
       "attribution_text": "Attributed to Daniele da Volterra／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/michelangelo.jpg",
-      "notes": "Commons: Michelangelo Buonarroti (1475–1564) title QS:P1476,en:\"Michelangelo Buonarroti (1475–1564) \" label QS:Len,\"Michelangelo Buonarroti (1475–1564) \" label QS:Lit,\"Michelangelo Buonarroti\" label QS:Lde,\"Michelangelo Buonarroti\" label QS:Lfr,\"Michelangelo Buonarroti\" label QS:Lnl,\"Michelangelo Buonarroti\" | page: Michelangelo | original 1382x1600 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Michelangelo Buonarroti (1475–1564) title QS:P1476,en:\"Michelangelo Buonarroti (1475–1564) \" label QS:Len,\"Michelangelo Buonarroti (1475–1564) \" label QS:Lit,\"Michelangelo Buonarroti\" label QS:Lde,\"Michelangelo Buonarroti\" label QS:Lfr,\"Michelangelo Buonarroti\" label QS:Lnl,\"Michelangelo Buonarroti\" | page: Michelangelo | original 1382x1600 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2547 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F02%2FMichelangelo_Daniele_da_Volterra_%2528dettaglio%2529.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "mies-van-der-rohe",
@@ -3658,26 +3891,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/minnette-de-silva-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-640.jpg",
+      "path": "photos/minnette-de-silva-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "minnette-de-silva-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 37172,
-          "sha256": "bae1e5c1ee7740de1fda4123d56f8c06a212f21a002e6ee0f8ddc6bba4253352",
+          "bytes": 31123,
+          "sha256": "fb6a29cb82edbf6d38ac120fa806d504c06e45d45f8d94a76ca410304808ec49",
           "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-640.avif"
         },
         {
@@ -3692,12 +3926,36 @@
           "name": "minnette-de-silva-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 49792,
-          "sha256": "80f01134c1084f9edbd8bca8514ffc728cb3e5a3f29af22b712325593fa45487",
+          "bytes": 47862,
+          "sha256": "c00788cf7323b4e70bb1d9208fa0036b174d3960d23e53682ff5996b57af74ae",
           "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-640.webp"
+        },
+        {
+          "name": "minnette-de-silva-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 91395,
+          "sha256": "d8d04310772e8ea9cde60cd85df7d61381254271c75b84cfd4f41004fd89656a",
+          "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-1280.avif"
+        },
+        {
+          "name": "minnette-de-silva-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 167651,
+          "sha256": "8213fa97e2937534135e1b265e20ec82516273971c33a4b71b47db4a71a5a117",
+          "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-1280.jpg"
+        },
+        {
+          "name": "minnette-de-silva-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 124134,
+          "sha256": "7d4bd5c75b1986c472222d8b7fd3ce312c527838c5d468d0c92e513da8df47ba",
+          "url": "https://pplimg.zgjz.org/photos/minnette-de-silva-1280.webp"
         }
       ],
-      "bytes": 142787,
+      "bytes": 517988,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3715,34 +3973,35 @@
       "modification": "yes",
       "attribution_text": "PAP／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/minnette-de-silva.png",
-      "notes": "Commons: Pablo Picasso na Kongresie Intelektualistów | page: Minnette de Silva | original 1237x908 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "source_file": "assets/photos/_originals/minnette-de-silva.jpg",
+      "notes": "Commons: Pablo Picasso na Kongresie Intelektualistów | page: Minnette de Silva | original 1237x908 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1615 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FPablo_Picasso_na_Kongresie_Intelektualist%25C3%25B3w.png&w=2200&output=jpg"
     },
     {
       "asset_id": "norman-foster",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/norman-foster-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/norman-foster-640.jpg",
+      "path": "photos/norman-foster-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/norman-foster-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "norman-foster-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 34812,
-          "sha256": "3caddc10d9d7936785d501563c30105ce26959dd30b2c6d7698bdcff11acdaf4",
+          "bytes": 28549,
+          "sha256": "31a014b1cbfe704eddcda319a81da687a631a7960ef57a5550402f5dcd54ffa4",
           "url": "https://pplimg.zgjz.org/photos/norman-foster-640.avif"
         },
         {
@@ -3757,12 +4016,36 @@
           "name": "norman-foster-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 36352,
-          "sha256": "08aaeb6e3cb83549104270e0e954112314b84bfaa1ba243b5c68854494512f0a",
+          "bytes": 34892,
+          "sha256": "deb3b52dd1500315d4a19f55040f2211f14bfec44e0270603ab60a30b48d11ac",
           "url": "https://pplimg.zgjz.org/photos/norman-foster-640.webp"
+        },
+        {
+          "name": "norman-foster-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 90767,
+          "sha256": "7438805c9d1f7639fe3287be16a90143386880677188954f1d36a1f2364eec8d",
+          "url": "https://pplimg.zgjz.org/photos/norman-foster-1280.avif"
+        },
+        {
+          "name": "norman-foster-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 190025,
+          "sha256": "38f4c94d95ec82b6cd612f15fed021a7fea831eeaba683be5e0971c9ff204f16",
+          "url": "https://pplimg.zgjz.org/photos/norman-foster-1280.jpg"
+        },
+        {
+          "name": "norman-foster-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 97348,
+          "sha256": "93abe6b7caacdde1f233a64124419029156192d72073314b52c851c09a766487",
+          "url": "https://pplimg.zgjz.org/photos/norman-foster-1280.webp"
         }
       ],
-      "bytes": 130677,
+      "bytes": 501094,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -3781,7 +4064,7 @@
       "attribution_text": "摄影：bigbug21／CC BY-SA 2.5／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/norman-foster.jpg",
-      "notes": "Commons: Norman Foster dresden 061110 | page: Norman Foster | original 1000x1261 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Norman Foster dresden 061110 | page: Norman Foster | original 1000x1261 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2774 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa6%2FNorman_Foster_dresden_061110.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a01-alejandro-aravena",
@@ -4099,18 +4382,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a01-joze-plecnik-500.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-500.jpg",
+      "path": "photos/p3-a01-joze-plecnik-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        500
+        500,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 500,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -4136,9 +4421,49 @@
           "bytes": 14302,
           "sha256": "7c0949a3e4200f26cb8c282e504d5e2c31cc06b4f345069a1f5b059fcda6c56e",
           "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-500.webp"
+        },
+        {
+          "name": "p3-a01-joze-plecnik-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 15071,
+          "sha256": "c80908c93c852fe62c325306e44505be2a53cb6b2c92f948f3c52bce32de7b84",
+          "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-640.avif"
+        },
+        {
+          "name": "p3-a01-joze-plecnik-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 17426,
+          "sha256": "d7d0050c476727882f846e03951f170f16fe0b8dc59e2d54e9c2bfec5cbb7c9d",
+          "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-640.webp"
+        },
+        {
+          "name": "p3-a01-joze-plecnik-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 32319,
+          "sha256": "f60dc70da8620a21f9a7d87475809ef0fedcd00bab7a6e98e1e505bab1c8beab",
+          "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-1280.avif"
+        },
+        {
+          "name": "p3-a01-joze-plecnik-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 80629,
+          "sha256": "45a6f068e51b0051f473b00cae2baee6be6e59d5c80e913451dc386c57f09d53",
+          "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-1280.jpg"
+        },
+        {
+          "name": "p3-a01-joze-plecnik-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 40554,
+          "sha256": "2a7b2caeca1940a1cf5fba4496be3e87948db540b6b99d9a79d580169b741b93",
+          "url": "https://pplimg.zgjz.org/photos/p3-a01-joze-plecnik-1280.webp"
         }
       ],
-      "bytes": 53262,
+      "bytes": 239261,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -4157,7 +4482,7 @@
       "attribution_text": "Anonymous Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a01-joze-plecnik.jpg",
-      "notes": "Commons: Jože Plečnik (1943), Zbirka upodobitev znanih Slovencev NUK | page: Jože Plečnik | original 500x371 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Jože Plečnik (1943), Zbirka upodobitev znanih Slovencev NUK | page: Jože Plečnik | original 500x371 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1632 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FJo%25C5%25BEe_Ple%25C4%258Dnik_%25281943%2529%252C_Zbirka_upodobitev_znanih_Slovencev_NUK.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a01-mariam-kamara",
@@ -4393,26 +4718,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a02-kenneth-yeang-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-640.jpg",
+      "path": "photos/p3-a02-kenneth-yeang-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "p3-a02-kenneth-yeang-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 30355,
-          "sha256": "2289d888c7748f71a27d905a6fe4059326ea239f8b83e3a912cfca9fef11f34a",
+          "bytes": 26310,
+          "sha256": "8b23db0238b2ea56e7b7351e6a5651aa8753d2628aa1c89950933a9deaa6681b",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-640.avif"
         },
         {
@@ -4427,12 +4753,36 @@
           "name": "p3-a02-kenneth-yeang-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 43664,
-          "sha256": "087cd37ac79846f142e194db170e2ad49267ea6ccfb64f7493559f0892e909e4",
+          "bytes": 40872,
+          "sha256": "d750b3c3706c53698d00cc4407b6233117658eaafd87bc14a4943c547abc642a",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-640.webp"
+        },
+        {
+          "name": "p3-a02-kenneth-yeang-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 91212,
+          "sha256": "a95d06ce445b25df843c14b22d0a4f77258b930d783f3b4f1a6f890ebc6f8273",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-1280.avif"
+        },
+        {
+          "name": "p3-a02-kenneth-yeang-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 176612,
+          "sha256": "b239da43b3e3adfa2f19abd6bff871c05afed4e8de6c3388dda82fe56c08414e",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-1280.jpg"
+        },
+        {
+          "name": "p3-a02-kenneth-yeang-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 139386,
+          "sha256": "79f52abb1b6ca5f471787e28042ab3d1399fc14f1f8a4fb9515808eaf4e9eaba",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-kenneth-yeang-1280.webp"
         }
       ],
-      "bytes": 123853,
+      "bytes": 524226,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -4451,7 +4801,7 @@
       "attribution_text": "摄影：Rossi101／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a02-kenneth-yeang.jpg",
-      "notes": "Commons: Bashirul Haq and Ken Yeang | page: Commons search | original 980x583 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Bashirul Haq and Ken Yeang | page: Commons search | original 980x583 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1309 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8e%2FBashirul_Haq_and_Ken_Yeang.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a02-lina-ghotmeh",
@@ -4540,18 +4890,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a02-nader-ardalan-578.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-578.jpg",
+      "path": "photos/p3-a02-nader-ardalan-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        578
+        578,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 578,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -4577,9 +4929,49 @@
           "bytes": 75030,
           "sha256": "a45af6851118d1e39899e6189428b366cce6c594244440ee1888c40134fbc3a8",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-578.webp"
+        },
+        {
+          "name": "p3-a02-nader-ardalan-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 46229,
+          "sha256": "d3a5d9bcc846623ce85e187783519c069fc8bd22ce697268a38857a2f82628cb",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-640.avif"
+        },
+        {
+          "name": "p3-a02-nader-ardalan-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 63344,
+          "sha256": "e09766bc19ab015f9178c16fd53969dd6153c7c837dd0862fa537ddae6cbc567",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-640.webp"
+        },
+        {
+          "name": "p3-a02-nader-ardalan-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 137190,
+          "sha256": "6e8e702b2e571685266d5a369297ff805314d2bb83c19bc0d3cf505ccf2e6b26",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-1280.avif"
+        },
+        {
+          "name": "p3-a02-nader-ardalan-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 236096,
+          "sha256": "42f244fad19bad0b409f70391497d3dedc291046ccda81b9556d613242aa2889",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-1280.jpg"
+        },
+        {
+          "name": "p3-a02-nader-ardalan-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 169234,
+          "sha256": "3b28cc378636996a5cd3d61f52910be956f5168e3f4c0c1df2111760c6a35135",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-nader-ardalan-1280.webp"
         }
       ],
-      "bytes": 191682,
+      "bytes": 843775,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -4597,34 +4989,35 @@
       "modification": "yes",
       "attribution_text": "Prmkff／CC0／Wikimedia Commons",
       "rights_status": "cleared",
-      "source_file": "assets/photos/_originals/p3-a02-nader-ardalan.png",
-      "notes": "Commons: Naderardalan1986 | page: Nader Ardalan | original 578x744 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "source_file": "assets/photos/_originals/p3-a02-nader-ardalan.jpg",
+      "notes": "Commons: Naderardalan1986 | page: Nader Ardalan | original 578x744 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2832 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff4%2FNaderardalan1986.png&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a02-tatiana-bilbao",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a02-tatiana-bilbao-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-640.jpg",
+      "path": "photos/p3-a02-tatiana-bilbao-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "p3-a02-tatiana-bilbao-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 16876,
-          "sha256": "b8d44a4e5015314f04964bd6051aa9044e17bbc2a4613f9a9f7d666c9dbf5328",
+          "bytes": 12530,
+          "sha256": "ebe23a65aac8f9eeef87e6c208a74e63903979cac2e16a4e1e1ccce5fecee05c",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-640.avif"
         },
         {
@@ -4639,12 +5032,36 @@
           "name": "p3-a02-tatiana-bilbao-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 12926,
-          "sha256": "8e75a2cc1e13a01ace30a0c304be1c5e51ac392794c67719af9c0a7aa8996f2d",
+          "bytes": 12844,
+          "sha256": "686781fce09531cb6744ef1c6e68649d29f0a69661ffbd0defbd957714b4fb5f",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-640.webp"
+        },
+        {
+          "name": "p3-a02-tatiana-bilbao-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 40500,
+          "sha256": "30c250cb37c717d03ac8d12ce6415b2defe5ece41e7a346fabf3dd5dfb282925",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-1280.avif"
+        },
+        {
+          "name": "p3-a02-tatiana-bilbao-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 92327,
+          "sha256": "fda8491c59d3e180941249574d21a36c8c6e4d86f8a09f5832842f4dddbaa497",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-1280.jpg"
+        },
+        {
+          "name": "p3-a02-tatiana-bilbao-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 45530,
+          "sha256": "beeef2b2c7cff55dbae404037319241028838b86c2d4a088899f269be35f9dc0",
+          "url": "https://pplimg.zgjz.org/photos/p3-a02-tatiana-bilbao-1280.webp"
         }
       ],
-      "bytes": 55109,
+      "bytes": 229038,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -4663,7 +5080,7 @@
       "attribution_text": "摄影：Giuliano Pastorelli／CC BY-SA 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a02-tatiana-bilbao.jpg",
-      "notes": "Commons: Tatiana Bilbao | page: Tatiana Bilbao | original 1024x768 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Tatiana Bilbao | page: Tatiana Bilbao | original 1024x768 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1650 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa9%2FTatiana_Bilbao.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a02-yasmeen-lari",
@@ -4689,44 +5106,44 @@
           "name": "p3-a02-yasmeen-lari-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 41686,
-          "sha256": "cc5678e27e81164c4d650d5e278bc568bbc14e9603b8569a89a9311718572e46",
+          "bytes": 36393,
+          "sha256": "844391992a8a50d3cea11a2f18bcb0bd84ca6b398c998bedb95264e9600a0afb",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-yasmeen-lari-640.avif"
         },
         {
           "name": "p3-a02-yasmeen-lari-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 54130,
-          "sha256": "145872b4a2fb6287a93270aa58cf272503ab2b37638657210e98f42dbb09dd6b",
+          "bytes": 52668,
+          "sha256": "fb89352e3d0357978130152376d184eefb2cac225d7362255ed1fa4c22f677b3",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-yasmeen-lari-640.webp"
         },
         {
           "name": "p3-a02-yasmeen-lari-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 102474,
-          "sha256": "58908db43bfb7b6524a4c2adee1a742f41e638a1eca763fd848be203c88d45c1",
+          "bytes": 83148,
+          "sha256": "7868dd8c1cb1fa7b1c6f4acaeeb0a8050ba79c8dcd3187dad6ba56e5be243f8f",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-yasmeen-lari-1280.avif"
         },
         {
           "name": "p3-a02-yasmeen-lari-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 175360,
-          "sha256": "266662d210567a594004c3b514b942d66572881eeaf12edaac013a07a8d7b632",
+          "bytes": 173748,
+          "sha256": "b9108b1a33e868261d85cebeedb566d8ea5bd4300b1b343d4bfb4a8aa94757b8",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-yasmeen-lari-1280.jpg"
         },
         {
           "name": "p3-a02-yasmeen-lari-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 122722,
-          "sha256": "44b72ade0fca1df3661fcefd27cce2c2fd1d924c9c79a31f6f77a104fc34a0ee",
+          "bytes": 120272,
+          "sha256": "04bdf7e03688fd7df7a48d926e1410319d1479a4e011db16c9ae009ae146c206",
           "url": "https://pplimg.zgjz.org/photos/p3-a02-yasmeen-lari-1280.webp"
         }
       ],
-      "bytes": 496372,
+      "bytes": 466229,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -4745,7 +5162,7 @@
       "attribution_text": "摄影：BBC Urdu／CC BY 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a02-yasmeen-lari.jpg",
-      "notes": "Commons: Yasmeen Lari on BBC News | page: Yasmeen Lari | original 1369x1165 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Yasmeen Lari on BBC News | page: Yasmeen Lari | original 1369x1165 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1872 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7b%2FYasmeen_Lari_on_BBC_News.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a03-bohuslav-fuchs",
@@ -4998,26 +5415,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a03-vann-molyvann-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-640.jpg",
+      "path": "photos/p3-a03-vann-molyvann-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "p3-a03-vann-molyvann-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 19762,
-          "sha256": "8545993094debf1b6e448e180c54ee6e5e186cef2359564035ff0d9600cae19f",
+          "bytes": 16266,
+          "sha256": "0c2d83708e9fc8e2dff62d3146686d4f44b369e2c99e4b13f41411eae4cdfd73",
           "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-640.avif"
         },
         {
@@ -5032,12 +5450,36 @@
           "name": "p3-a03-vann-molyvann-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 21080,
-          "sha256": "dde14e60cadc193fb6846c2306ff4a100cdadcfce4519bfb91659a6a2a236806",
+          "bytes": 20610,
+          "sha256": "66b7eb2b7af73ff79e1f2ff963082875e57b575ab784d42c962ad4c149f4fc5c",
           "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-640.webp"
+        },
+        {
+          "name": "p3-a03-vann-molyvann-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 36963,
+          "sha256": "78ccfa82349c91c43257527288b692099660104b6545cb0d3bfe09147cce2ea8",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-1280.avif"
+        },
+        {
+          "name": "p3-a03-vann-molyvann-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 92129,
+          "sha256": "41022afedda0ff2361f3c139e2f3a2f0b073e12a0c1f7c51ee278314cab0f92e",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-1280.jpg"
+        },
+        {
+          "name": "p3-a03-vann-molyvann-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 45642,
+          "sha256": "dc6b2e07e4d76088e050bd24760d93177f2d2a0b52fe3a870e77a00256620171",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-vann-molyvann-1280.webp"
         }
       ],
-      "bytes": 76183,
+      "bytes": 246951,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5056,25 +5498,27 @@
       "attribution_text": "摄影：Achariyeak／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a03-vann-molyvann.jpg",
-      "notes": "Commons: Vann Molyvann | page: Vann Molyvann | original 920x613 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Vann Molyvann | page: Vann Molyvann | original 920x613 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1466 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe8%2FVann_Molyvann.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-a03-william-lim",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-a03-william-lim-544.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-544.jpg",
+      "path": "photos/p3-a03-william-lim-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        544
+        544,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 544,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -5100,9 +5544,49 @@
           "bytes": 18702,
           "sha256": "a4823cf69338aa48074b06cb1239a2cc337caa851020502018fe38ab21d9a495",
           "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-544.webp"
+        },
+        {
+          "name": "p3-a03-william-lim-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 22540,
+          "sha256": "1b60d3be1834e12507038bedbe39145721700ac985001cfb71a829ec039929c2",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-640.avif"
+        },
+        {
+          "name": "p3-a03-william-lim-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 22282,
+          "sha256": "786fc13cdc303a452a755e8202f0a893c4471dc092c7f8e3edb3162e99a1af76",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-640.webp"
+        },
+        {
+          "name": "p3-a03-william-lim-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 53637,
+          "sha256": "3d41e49a7df4fac8bfa3c07494a3eb5bb0f006f816e8f0e077a01d6d6e3c36d7",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-1280.avif"
+        },
+        {
+          "name": "p3-a03-william-lim-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 121929,
+          "sha256": "c88fb336f0f953d38abd72220ba3be72c0ae0927121113238966fc03b7d5d29f",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-1280.jpg"
+        },
+        {
+          "name": "p3-a03-william-lim-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 57456,
+          "sha256": "9e0c80b759d29fc877b93c94df4c8ab4f303747942e7ea9787cbed39801a5231",
+          "url": "https://pplimg.zgjz.org/photos/p3-a03-william-lim-1280.webp"
         }
       ],
-      "bytes": 76388,
+      "bytes": 354232,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5121,33 +5605,34 @@
       "attribution_text": "摄影：Smuconlaw .／CC BY-SA 3.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-a03-william-lim.jpg",
-      "notes": "Commons: William S. W. Lim at Select Books, Singapore - 20120124 | page: William S. W. Lim | original 544x720 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: William S. W. Lim at Select Books, Singapore - 20120124 | page: William S. W. Lim | original 544x720 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2912 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fcb%2FWilliam_S._W._Lim_at_Select_Books%252C_Singapore_-_20120124.JPG&w=2200&output=jpg"
     },
     {
       "asset_id": "p3-si01-alvar-aalto-foundation",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/p3-si01-alvar-aalto-foundation-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-640.jpg",
+      "path": "photos/p3-si01-alvar-aalto-foundation-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "p3-si01-alvar-aalto-foundation-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 31055,
-          "sha256": "03e12293f677bfde6a362829a549ff7b31d2c41eb2c3e655a3ba3a68e931b5ca",
+          "bytes": 22831,
+          "sha256": "c7a728cd89e9354c5f982d0a9ea1910367a3f1a3c58fdc454c79c2c848e3e9f9",
           "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-640.avif"
         },
         {
@@ -5162,12 +5647,36 @@
           "name": "p3-si01-alvar-aalto-foundation-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 29906,
-          "sha256": "9c1e9196b5c9f9303a4af53da9cf3f376412bd69622f2ac204a38c90c6752da1",
+          "bytes": 28998,
+          "sha256": "48efed1552be4d8e9d008a17d76fcaa925db1a054e5a94577d055d9e1b2e80ab",
           "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-640.webp"
+        },
+        {
+          "name": "p3-si01-alvar-aalto-foundation-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 72419,
+          "sha256": "78e1e7cd665e60d7caae320f07bf703f82657568119bfd1d1fb3e149f2109650",
+          "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-1280.avif"
+        },
+        {
+          "name": "p3-si01-alvar-aalto-foundation-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 169335,
+          "sha256": "eb294d7fabc7f67ab919e15925b171854b1a8a4ed51a241a914620b542b7ad93",
+          "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-1280.jpg"
+        },
+        {
+          "name": "p3-si01-alvar-aalto-foundation-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 89766,
+          "sha256": "5130c13ba5d241ca2cc4b55d09a46dfe1ec2a6a47c964030740ef9d76bc48832",
+          "url": "https://pplimg.zgjz.org/photos/p3-si01-alvar-aalto-foundation-1280.webp"
         }
       ],
-      "bytes": 108761,
+      "bytes": 431149,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5186,7 +5695,7 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/p3-si01-alvar-aalto-foundation.jpg",
-      "notes": "Commons: Alvar Aalto1 | page: Commons search | original 1200x1585 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated. 图像为阿尔托肖像，机构页以人物肖像呈现创始人。"
+      "notes": "Commons: Alvar Aalto1 | page: Commons search | original 1200x1585 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated. 图像为阿尔托肖像，机构页以人物肖像呈现创始人。; source upgraded to 2200x2906 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F25%2FAlvar_Aalto1.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "palladio",
@@ -5212,44 +5721,44 @@
           "name": "palladio-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 45500,
-          "sha256": "ad18eca2e61a7242faf4f56449deb10abfb7e0441cda1464cb3c9904dfeefbbb",
+          "bytes": 40623,
+          "sha256": "0f93d24fddb112e456f998f8902814ac3c70157229dba05e4e488e3a8c860d3e",
           "url": "https://pplimg.zgjz.org/photos/palladio-640.avif"
         },
         {
           "name": "palladio-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 48348,
-          "sha256": "6839dead47c5b0dc3f693ddfcbce369bde2c079638d5ddb8cf669115fd566f0e",
+          "bytes": 45480,
+          "sha256": "8ecb360d4d00e947d149ffce317e0a6b99debccb7e97f1508c86d6a923bc1561",
           "url": "https://pplimg.zgjz.org/photos/palladio-640.webp"
         },
         {
           "name": "palladio-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 191897,
-          "sha256": "e864829c6bbc589da81d076c217e313308e6d3f000f7c5ed8d6a5c14cf09387d",
+          "bytes": 170548,
+          "sha256": "352a943b59eadb427bda6a2726d3f0a55a8b6d56a23f324a67eb4e37e17cb68d",
           "url": "https://pplimg.zgjz.org/photos/palladio-1280.avif"
         },
         {
           "name": "palladio-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 253642,
-          "sha256": "95bde83263427ff4788d59226655b8037ca53fe7ec09eb2fb109e9478af1a7ba",
+          "bytes": 249672,
+          "sha256": "8898e49151cc3647ca98e4587209361434fa01b651f99c0b206d0c9abd44c887",
           "url": "https://pplimg.zgjz.org/photos/palladio-1280.jpg"
         },
         {
           "name": "palladio-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 201796,
-          "sha256": "224c21a828e0625b2cd97cd0c8af724a9cedafa635acf9db0a8ff2da9c28503f",
+          "bytes": 191432,
+          "sha256": "e816e8efd26c574fce5409a96d78d0eba70c1c76673a8e8b3232e32573f3fcbc",
           "url": "https://pplimg.zgjz.org/photos/palladio-1280.webp"
         }
       ],
-      "bytes": 741183,
+      "bytes": 697755,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5268,33 +5777,34 @@
       "attribution_text": "Alessandro Maganza／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/palladio.jpg",
-      "notes": "Commons: Portrait of Andrea Palladio | page: Andrea Palladio | original 1580x1814 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Portrait of Andrea Palladio | page: Andrea Palladio | original 1580x1814 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2526 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FAndrea_Palladio2.jpeg&w=2200&output=jpg"
     },
     {
       "asset_id": "peter-zumthor",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/peter-zumthor-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/peter-zumthor-640.jpg",
+      "path": "photos/peter-zumthor-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/peter-zumthor-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "peter-zumthor-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 32791,
-          "sha256": "31b4ac67f56b2be73183088933a8c3c2bfc2ec4111dd3ff5fd6e4588f80156e2",
+          "bytes": 26315,
+          "sha256": "0572efb7a8cd5c2398fa36f63044f620f16f773cad25ecc4481be67f27dece5b",
           "url": "https://pplimg.zgjz.org/photos/peter-zumthor-640.avif"
         },
         {
@@ -5309,12 +5819,36 @@
           "name": "peter-zumthor-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 33134,
-          "sha256": "d50722a4a5eaf5c3dd0188f198aeb399e2c4bac8e57955d6a8c44d9d21dd7782",
+          "bytes": 32198,
+          "sha256": "451b927df81c0f41301d9f13480f949e7f2151bdc59054fc4d14821eef498056",
           "url": "https://pplimg.zgjz.org/photos/peter-zumthor-640.webp"
+        },
+        {
+          "name": "peter-zumthor-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 78630,
+          "sha256": "26d29820eeeeda431f18ff76271058a1d1295ede3228abf8bd837b6433d15bd4",
+          "url": "https://pplimg.zgjz.org/photos/peter-zumthor-1280.avif"
+        },
+        {
+          "name": "peter-zumthor-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 169700,
+          "sha256": "6eea6b1c288dee67353d8377cb183eede0d9c3e34f1e5eb2edc63ff447296476",
+          "url": "https://pplimg.zgjz.org/photos/peter-zumthor-1280.jpg"
+        },
+        {
+          "name": "peter-zumthor-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 89248,
+          "sha256": "88a79cefbce2530947593e7d85e834625dd47c09dc211e8f13a33353f6755129",
+          "url": "https://pplimg.zgjz.org/photos/peter-zumthor-1280.webp"
         }
       ],
-      "bytes": 118330,
+      "bytes": 448496,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5333,7 +5867,7 @@
       "attribution_text": "摄影：CaseyJNewell／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/peter-zumthor.jpg",
-      "notes": "Commons: Peter Zumthor-09199 | page: Peter Zumthor | original 1218x1827 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Peter Zumthor-09199 | page: Peter Zumthor | original 1218x1827 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3300 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F64%2FPeter_Zumthor-09199.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "pritzker-prize",
@@ -5716,26 +6250,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/richard-rogers-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/richard-rogers-640.jpg",
+      "path": "photos/richard-rogers-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/richard-rogers-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "richard-rogers-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 31652,
-          "sha256": "fe4f8f17facf71b55f7535ef15f8552662ffc2d798a5c9f2e721db92ddc49cdc",
+          "bytes": 24966,
+          "sha256": "033f900fa90f0649709d974830763ef4976aeb0e86b2e4bb5d497921bfefb504",
           "url": "https://pplimg.zgjz.org/photos/richard-rogers-640.avif"
         },
         {
@@ -5750,12 +6285,36 @@
           "name": "richard-rogers-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 32438,
-          "sha256": "14092c52276400cca85a4bbee9e799fa8ce7acfb4c8c47611c5303deb3c0838f",
+          "bytes": 29450,
+          "sha256": "a6e2bb273178a01089b4b9fe00768158200eac72bea4e8936cbb90b935bca0eb",
           "url": "https://pplimg.zgjz.org/photos/richard-rogers-640.webp"
+        },
+        {
+          "name": "richard-rogers-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 83737,
+          "sha256": "50a856810f3ec33b8c3ff4e18b18bea87f076292096b5116cdd3d5860055d212",
+          "url": "https://pplimg.zgjz.org/photos/richard-rogers-1280.avif"
+        },
+        {
+          "name": "richard-rogers-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 160468,
+          "sha256": "21db1823322c02bc39d28466f83df10adf7f13f20bc1065fde54f4fc948d0d71",
+          "url": "https://pplimg.zgjz.org/photos/richard-rogers-1280.jpg"
+        },
+        {
+          "name": "richard-rogers-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 94704,
+          "sha256": "db6d2a354c72f41b476c61d609170c1708cd83ba683d48b021713ab5a9ec691b",
+          "url": "https://pplimg.zgjz.org/photos/richard-rogers-1280.webp"
         }
       ],
-      "bytes": 109674,
+      "bytes": 438909,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5774,25 +6333,27 @@
       "attribution_text": "摄影：Andrew Zuckerman／CC BY 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/richard-rogers.jpg",
-      "notes": "Commons: Richard Rogers - Portrait 2008 (3x4 cropped) | page: Richard Rogers | original 812x1077 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Richard Rogers - Portrait 2008 (3x4 cropped) | page: Richard Rogers | original 812x1077 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2918 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe3%2FRichard_Rogers_-_Portrait_2008_%25283x4_cropped%2529.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "seung-h-sang",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/seung-h-sang-500.jpg",
-      "url": "https://pplimg.zgjz.org/photos/seung-h-sang-500.jpg",
+      "path": "photos/seung-h-sang-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/seung-h-sang-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        500
+        500,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 500,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -5818,9 +6379,49 @@
           "bytes": 23164,
           "sha256": "4e7c9cae6ee155941714200caf154f71334802dfb778e312b63fdb4a4238cf60",
           "url": "https://pplimg.zgjz.org/photos/seung-h-sang-500.webp"
+        },
+        {
+          "name": "seung-h-sang-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 20950,
+          "sha256": "3bdae13620d2fced6ac94ab26906978c9679b141a12f8fee5e66750a512f38b0",
+          "url": "https://pplimg.zgjz.org/photos/seung-h-sang-640.avif"
+        },
+        {
+          "name": "seung-h-sang-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 26738,
+          "sha256": "3410991589caec65c99d8c12819be8216700d96b8c717c238ae5f846a5702fa8",
+          "url": "https://pplimg.zgjz.org/photos/seung-h-sang-640.webp"
+        },
+        {
+          "name": "seung-h-sang-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 42820,
+          "sha256": "9320bdfd2fc457340c37bd454b24f7bc9e7bda8a439228bb2fc2d44d77c15b76",
+          "url": "https://pplimg.zgjz.org/photos/seung-h-sang-1280.avif"
+        },
+        {
+          "name": "seung-h-sang-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 116498,
+          "sha256": "076784e750d81636ce95b6ed20bc6f831fc5d2a9bc5fcbacb1c3cbed9c6a2248",
+          "url": "https://pplimg.zgjz.org/photos/seung-h-sang-1280.jpg"
+        },
+        {
+          "name": "seung-h-sang-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 62034,
+          "sha256": "77bd2b9c5ee2f55936de715b8381e491415e70277e8236da8ed0147f3f011aa2",
+          "url": "https://pplimg.zgjz.org/photos/seung-h-sang-1280.webp"
         }
       ],
-      "bytes": 75109,
+      "bytes": 344149,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5839,33 +6440,34 @@
       "attribution_text": "摄影：Killer whale219／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/seung-h-sang.jpg",
-      "notes": "Commons: 20141001 1412140482.jpg 99 20141001142017 | page: Seung H-Sang | original 500x582 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: 20141001 1412140482.jpg 99 20141001142017 | page: Seung H-Sang | original 500x582 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2561 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F61%2F20141001_1412140482.jpg_99_20141001142017.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "shigeru-ban",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/shigeru-ban-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/shigeru-ban-640.jpg",
+      "path": "photos/shigeru-ban-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/shigeru-ban-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "shigeru-ban-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 19988,
-          "sha256": "069d8c670976211c0ec48d2d5fa3bc79f86e5779d076c8ae00a1c243815f76cb",
+          "bytes": 15365,
+          "sha256": "4149dce7dc26a744fb86b8af45a283040a57d5b986094f0833a68ac46518f6a8",
           "url": "https://pplimg.zgjz.org/photos/shigeru-ban-640.avif"
         },
         {
@@ -5880,12 +6482,36 @@
           "name": "shigeru-ban-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 18154,
-          "sha256": "d07e2170f1360f55ac0a327d04a47c1bd16398f3d173bb77d656c9ac90859d87",
+          "bytes": 18116,
+          "sha256": "54e6475ad6896f0dac9b93618bf71ef48e56f9d12061dbb2315ee55706f86af8",
           "url": "https://pplimg.zgjz.org/photos/shigeru-ban-640.webp"
+        },
+        {
+          "name": "shigeru-ban-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 41653,
+          "sha256": "d5d8fdce23cea09fab743376d611ceb6ea9d038f6568e075bbb3107fef029891",
+          "url": "https://pplimg.zgjz.org/photos/shigeru-ban-1280.avif"
+        },
+        {
+          "name": "shigeru-ban-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 108795,
+          "sha256": "d9f79261a883cec3ad438346f7af1f0fe8ffd2b2d76acd9b335d242b83895e19",
+          "url": "https://pplimg.zgjz.org/photos/shigeru-ban-1280.jpg"
+        },
+        {
+          "name": "shigeru-ban-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 55566,
+          "sha256": "9cd37ea794d44044234a33e62a40795c78464ac8b75163d3e51e145a455cf1ea",
+          "url": "https://pplimg.zgjz.org/photos/shigeru-ban-1280.webp"
         }
       ],
-      "bytes": 71192,
+      "bytes": 272545,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -5904,7 +6530,7 @@
       "attribution_text": "摄影：準建築人手札網站／CC BY 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/shigeru-ban.jpg",
-      "notes": "Commons: Shigeru Ban | page: Shigeru Ban | original 1128x1066 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Shigeru Ban | page: Shigeru Ban | original 1128x1066 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2079 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe0%2FShigeru_Ban.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "street-corner-crowd",
@@ -6012,44 +6638,44 @@
           "name": "sverre-fehn-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 20573,
-          "sha256": "98226b1de4bebfcfb78e36986adf8ec7956b6bec12176d4d87dbaa34888c367a",
+          "bytes": 16193,
+          "sha256": "b4f57cb3b9af9565e9d5337dcb383777e00ae1bb07381463fbb7fe6cf88a0594",
           "url": "https://pplimg.zgjz.org/photos/sverre-fehn-640.avif"
         },
         {
           "name": "sverre-fehn-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 25320,
-          "sha256": "f3212d86b1fb3e24df7b9842d49157b3a954e96f0569219d33392cdb93eee966",
+          "bytes": 21820,
+          "sha256": "c1a0ded205b7773c8e4eaced0f8d78efb30a6f85037643d15acf335a557acd1f",
           "url": "https://pplimg.zgjz.org/photos/sverre-fehn-640.webp"
         },
         {
           "name": "sverre-fehn-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 69971,
-          "sha256": "7812f231b8763799356d00a91ac583541f0747a3731404d0f35a90ab8a4f019e",
+          "bytes": 47292,
+          "sha256": "212b550921e6e331911484cbb621a8e313f04fc93da7ad039fa46121727b5cfc",
           "url": "https://pplimg.zgjz.org/photos/sverre-fehn-1280.avif"
         },
         {
           "name": "sverre-fehn-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 120891,
-          "sha256": "c388c33d2c9d21362ad8850f3d235ed6b155d16f757a95c5bdc8c800e03a4265",
+          "bytes": 98574,
+          "sha256": "2d02944f1d7bf10eb3017b7c3556f1cc02da0117bda9f1e85995de34f4fc16a6",
           "url": "https://pplimg.zgjz.org/photos/sverre-fehn-1280.jpg"
         },
         {
           "name": "sverre-fehn-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 79214,
-          "sha256": "e0bb30cf7a26974cb0795ce8068029814d5459ec47c2ae3964cb49c84e92a96c",
+          "bytes": 65528,
+          "sha256": "daa83d08ce95c96574b6f91d8e920e8805536f05de65f1fbc13d11c68a7dbfe0",
           "url": "https://pplimg.zgjz.org/photos/sverre-fehn-1280.webp"
         }
       ],
-      "bytes": 315969,
+      "bytes": 249407,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6068,7 +6694,7 @@
       "attribution_text": "摄影：Teigens Fotoatelier / Dextra Photo／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/sverre-fehn.jpg",
-      "notes": "Commons: Sverre Fehn DEX T 1954 006 | page: Commons search | original 4000x2842 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Sverre Fehn DEX T 1954 006 | page: Commons search | original 4000x2842 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1563 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F24%2FSverre_Fehn_DEX_T_1954_006.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "tadao-ando",
@@ -6239,26 +6865,27 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/vo-trong-nghia-640.jpg",
-      "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-640.jpg",
+      "path": "photos/vo-trong-nghia-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        640
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 640,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
           "name": "vo-trong-nghia-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 19122,
-          "sha256": "185deced4d04d346aa2994f61de32a5a54b2a3a1ab82209c16d9abf249e42c91",
+          "bytes": 15322,
+          "sha256": "aa7f64cccdaaa2f040415cd6a6b899e05d64f4bc3442883185ccba9afc51d28f",
           "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-640.avif"
         },
         {
@@ -6273,12 +6900,36 @@
           "name": "vo-trong-nghia-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 17818,
-          "sha256": "3498a236cafbf1bf07635fa00788a761ccbcd4e73a2513b0ac92cee82c2e12f8",
+          "bytes": 16610,
+          "sha256": "287052e10e93fcf17a96f4f26072ff69cb6c749d6a830d5c05db67cc00fda419",
           "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-640.webp"
+        },
+        {
+          "name": "vo-trong-nghia-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 49987,
+          "sha256": "eb1ffbbd42ef2297694eada405e726dd4ddf545d12d232b9fbed4c75987fe20c",
+          "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-1280.avif"
+        },
+        {
+          "name": "vo-trong-nghia-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 103813,
+          "sha256": "07b35bf6b1d644d74af33a212b1940c4aca5991f5e6a79a5597c8fbd925a7730",
+          "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-1280.jpg"
+        },
+        {
+          "name": "vo-trong-nghia-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 51446,
+          "sha256": "e3cd8fd864b184f0522afda9abe4d87f69f713b25f1ecd4b7a0fa847669b816f",
+          "url": "https://pplimg.zgjz.org/photos/vo-trong-nghia-1280.webp"
         }
       ],
-      "bytes": 68556,
+      "bytes": 268794,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6297,25 +6948,27 @@
       "attribution_text": "摄影：Verograph／CC BY 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/vo-trong-nghia.jpg",
-      "notes": "Commons: Vo Trong Nghia 20141210 Braunschweig 768p | page: Võ Trọng Nghĩa | original 783x768 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Vo Trong Nghia 20141210 Braunschweig 768p | page: Võ Trọng Nghĩa | original 783x768 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x2158 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FVo_Trong_Nghia_20141210_Braunschweig_768p.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "walter-gropius",
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/walter-gropius-540.jpg",
-      "url": "https://pplimg.zgjz.org/photos/walter-gropius-540.jpg",
+      "path": "photos/walter-gropius-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/walter-gropius-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        540
+        540,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 540,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -6341,9 +6994,49 @@
           "bytes": 29712,
           "sha256": "ee755afba0e598329bb43deae2b65b2abef8f41fd2bf96f621db51881970e4fd",
           "url": "https://pplimg.zgjz.org/photos/walter-gropius-540.webp"
+        },
+        {
+          "name": "walter-gropius-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 26667,
+          "sha256": "7de6f2da40c2a32e0e1a9e91d9c77b939bb27640d71020eb9877157e497453e7",
+          "url": "https://pplimg.zgjz.org/photos/walter-gropius-640.avif"
+        },
+        {
+          "name": "walter-gropius-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 31446,
+          "sha256": "8665b5e17afa6a3bfc58cde3007db9f9a1f96213d6fe07119175af3ad08dce5e",
+          "url": "https://pplimg.zgjz.org/photos/walter-gropius-640.webp"
+        },
+        {
+          "name": "walter-gropius-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 63955,
+          "sha256": "b5bf48d429c8440e1f441090278b1fc94bb122c524f90e76d6462417f81f2417",
+          "url": "https://pplimg.zgjz.org/photos/walter-gropius-1280.avif"
+        },
+        {
+          "name": "walter-gropius-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 156114,
+          "sha256": "e77e4f4e67c70a4864d838ee496be2960808d7baf7d0ff67cc0496387f305a58",
+          "url": "https://pplimg.zgjz.org/photos/walter-gropius-1280.jpg"
+        },
+        {
+          "name": "walter-gropius-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 82400,
+          "sha256": "2d3e3cd9d7790b6482c459712f01d9f5bf3ec7e1d086e460ed12bce120e34932",
+          "url": "https://pplimg.zgjz.org/photos/walter-gropius-1280.webp"
         }
       ],
-      "bytes": 97353,
+      "bytes": 457935,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6362,7 +7055,7 @@
       "attribution_text": "未署名作者／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/walter-gropius.jpg",
-      "notes": "Commons: German: Der Architekt Walter Gropius, Begründer des Staatlichen Bauhauses Weimar, um 1919 label QS:Lde,\"Der Architekt Walter Gropius, Begründer des Staatlichen Bauhauses Weimar, um 1919\" | page: Walter Gropius | original 540x763 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: German: Der Architekt Walter Gropius, Begründer des Staatlichen Bauhauses Weimar, um 1919 label QS:Lde,\"Der Architekt Walter Gropius, Begründer des Staatlichen Bauhauses Weimar, um 1919\" | page: Walter Gropius | original 540x763 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3109 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb5%2FWalterGropius-1919.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "wang-shu",
@@ -6451,18 +7144,20 @@
       "home_shard": "pplimg",
       "domain": "pplimg.zgjz.org",
       "base_url": "https://pplimg.zgjz.org",
-      "path": "photos/wu-liangyong-384.jpg",
-      "url": "https://pplimg.zgjz.org/photos/wu-liangyong-384.jpg",
+      "path": "photos/wu-liangyong-1280.jpg",
+      "url": "https://pplimg.zgjz.org/photos/wu-liangyong-1280.jpg",
       "shard_dir": "photos",
       "widths": [
-        384
+        384,
+        640,
+        1280
       ],
       "formats": [
         "avif",
         "jpg",
         "webp"
       ],
-      "default_width": 384,
+      "default_width": 1280,
       "default_format": "jpg",
       "files": [
         {
@@ -6488,9 +7183,49 @@
           "bytes": 24342,
           "sha256": "e633d2d22c91c9be8b96788309bd4e1ca2c36ce33f50d3a0e522ae9c17c94fbe",
           "url": "https://pplimg.zgjz.org/photos/wu-liangyong-384.webp"
+        },
+        {
+          "name": "wu-liangyong-640.avif",
+          "width": 640,
+          "format": "avif",
+          "bytes": 32651,
+          "sha256": "6ca5b647da35c2524287cb6fb613550eedec039765cb61db200e158cd630fd11",
+          "url": "https://pplimg.zgjz.org/photos/wu-liangyong-640.avif"
+        },
+        {
+          "name": "wu-liangyong-640.webp",
+          "width": 640,
+          "format": "webp",
+          "bytes": 39802,
+          "sha256": "282e98b7d0a92e79684b9aa877a6aef79c51cee97c506b1ac06c3f663a74f061",
+          "url": "https://pplimg.zgjz.org/photos/wu-liangyong-640.webp"
+        },
+        {
+          "name": "wu-liangyong-1280.avif",
+          "width": 1280,
+          "format": "avif",
+          "bytes": 67501,
+          "sha256": "dc22ba8e66992e9ee67ae5d83eee53fba4332fc975ef81ed2804bb18615cec33",
+          "url": "https://pplimg.zgjz.org/photos/wu-liangyong-1280.avif"
+        },
+        {
+          "name": "wu-liangyong-1280.jpg",
+          "width": 1280,
+          "format": "jpg",
+          "bytes": 165600,
+          "sha256": "968f0a4e14d64dd91a4ce2819b76770d5f99c91b8ba497e42f783384f794d7dc",
+          "url": "https://pplimg.zgjz.org/photos/wu-liangyong-1280.jpg"
+        },
+        {
+          "name": "wu-liangyong-1280.webp",
+          "width": 1280,
+          "format": "webp",
+          "bytes": 96118,
+          "sha256": "cffc557b18318ec6c3a08cca791af11745f084f646b88f12b25e6fa89c6c6a9d",
+          "url": "https://pplimg.zgjz.org/photos/wu-liangyong-1280.webp"
         }
       ],
-      "bytes": 72726,
+      "bytes": 474398,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6509,7 +7244,7 @@
       "attribution_text": "Unknown author Unknown author／Public domain／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/wu-liangyong.jpg",
-      "notes": "Commons: Wu Liangyong at the age of 24 | page: Wu Liangyong | original 384x537 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Wu Liangyong at the age of 24 | page: Wu Liangyong | original 384x537 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x3077 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd3%2FWu_Liangyong_at_the_age_of_24.jpg&w=2200&output=jpg"
     },
     {
       "asset_id": "zaha-hadid-abfab2",
@@ -6535,44 +7270,44 @@
           "name": "zaha-hadid-abfab2-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 33631,
-          "sha256": "48fe4e9bb0aa3b1c9888cfea490b908fc5ef509027866cd0c68fff808ff54534",
+          "bytes": 21317,
+          "sha256": "e5c51d03d8b6720e310c40ae8b1c04211e43ad612ff104ea72f757f60f27e6cf",
           "url": "https://pplimg.zgjz.org/photos/zaha-hadid-abfab2-640.avif"
         },
         {
           "name": "zaha-hadid-abfab2-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 36582,
-          "sha256": "71c467978d50595aeba5f8a4417945a8fc79136095ab03581c38239e3fba1e08",
+          "bytes": 24434,
+          "sha256": "159ca28b98ca503c6b78b06958704405b63d327740243aefbfb5f1bf1a333628",
           "url": "https://pplimg.zgjz.org/photos/zaha-hadid-abfab2-640.webp"
         },
         {
           "name": "zaha-hadid-abfab2-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 201939,
-          "sha256": "5de3edc30acba7ae89a8ae40440c1a0d44a237b26b5d40cd0bc83e715fa8acee",
+          "bytes": 100479,
+          "sha256": "a36e32e9bf8286a3a7ae28affa002a3a9534885549c7bc99d7badd9e3aa99ebd",
           "url": "https://pplimg.zgjz.org/photos/zaha-hadid-abfab2-1280.avif"
         },
         {
           "name": "zaha-hadid-abfab2-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 289863,
-          "sha256": "47ff24f7a427b856484b7db5efff9f60512f7b3196be09bf60da32e4e2606531",
+          "bytes": 181526,
+          "sha256": "e4353c6baffea05618c941c982cba4ee6b30e4b4bcb84e87fc1902f1f015de5f",
           "url": "https://pplimg.zgjz.org/photos/zaha-hadid-abfab2-1280.jpg"
         },
         {
           "name": "zaha-hadid-abfab2-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 220594,
-          "sha256": "bcae17294fc6d8b567a3439ce6599d1a1e3fb7e44df881ea0f2ac6e64c0766f7",
+          "bytes": 119138,
+          "sha256": "45c51ff0bbb4765b42bc2c697f60a26b7318468d5edcedaebe5424c3d749eeac",
           "url": "https://pplimg.zgjz.org/photos/zaha-hadid-abfab2-1280.webp"
         }
       ],
-      "bytes": 782609,
+      "bytes": 446894,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6591,7 +7326,7 @@
       "attribution_text": "摄影：Columbia GSAPP／CC BY 2.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/zaha-hadid-abfab2.jpg",
-      "notes": "Commons: Zaha Hadid - Presentation 'What is new?' (cropped) | page: Zaha Hadid | original 1729x1834 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Zaha Hadid - Presentation 'What is new?' (cropped) | page: Zaha Hadid | original 1729x1834 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 1729x1834 on 2026-12-08 from https://upload.wikimedia.org/wikipedia/commons/2/27/Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
     },
     {
       "asset_id": "zhang-yonghe",
@@ -6699,44 +7434,44 @@
           "name": "zhu-pei-640.avif",
           "width": 640,
           "format": "avif",
-          "bytes": 15276,
-          "sha256": "fb3561c991145f7516582170525f4f10a1f5733b27e24f787dcad14e154e01c6",
+          "bytes": 10746,
+          "sha256": "2f0bd79d3e549b9d7e89a024d6261ada66d930f375779802c539c2306d71a93b",
           "url": "https://pplimg.zgjz.org/photos/zhu-pei-640.avif"
         },
         {
           "name": "zhu-pei-640.webp",
           "width": 640,
           "format": "webp",
-          "bytes": 17918,
-          "sha256": "684ef64f03a6053d9d815e230a9baadb936aaeece903d2c6db700f22f9535023",
+          "bytes": 13132,
+          "sha256": "39f7e3fb2760b448e342da547d2a77bfe1bfea19fcbec4abf968bb5b7685de4a",
           "url": "https://pplimg.zgjz.org/photos/zhu-pei-640.webp"
         },
         {
           "name": "zhu-pei-1280.avif",
           "width": 1280,
           "format": "avif",
-          "bytes": 108422,
-          "sha256": "1417132db11a0b17c3ff54e3b97f576baf8ab42907d8137d0e65a9d1ec67059a",
+          "bytes": 39233,
+          "sha256": "dbccba11280e5c3ffebac30b671e57e26aa4eddf31fd38954b039586dcc25021",
           "url": "https://pplimg.zgjz.org/photos/zhu-pei-1280.avif"
         },
         {
           "name": "zhu-pei-1280.jpg",
           "width": 1280,
           "format": "jpg",
-          "bytes": 155774,
-          "sha256": "d0df12d217ef79364628ebeb5d6f8f3c336b73352551822c8033e2da72a0925e",
+          "bytes": 88126,
+          "sha256": "3a936ffea1a080e83cd571ce8c254a9b091a59cdeb7fefdae5e2efef76284fdd",
           "url": "https://pplimg.zgjz.org/photos/zhu-pei-1280.jpg"
         },
         {
           "name": "zhu-pei-1280.webp",
           "width": 1280,
           "format": "webp",
-          "bytes": 146114,
-          "sha256": "711e8f8b5c0a14c8e4f2e3a44710ee71179b91343849b9b8e2c0043e7d893016",
+          "bytes": 71588,
+          "sha256": "db26fd04977c0518fc8a36c8616ad985b2ed6643879e9638a8106a81fbcfc14b",
           "url": "https://pplimg.zgjz.org/photos/zhu-pei-1280.webp"
         }
       ],
-      "bytes": 443504,
+      "bytes": 222825,
       "asset_type": "photo",
       "asset_domain": "people",
       "primary_subject": "person_or_group",
@@ -6755,7 +7490,7 @@
       "attribution_text": "摄影：GSAPPstudent／CC BY-SA 4.0／Wikimedia Commons",
       "rights_status": "cleared",
       "source_file": "assets/photos/_originals/zhu-pei.jpg",
-      "notes": "Commons: Zhu Pei at Studio Pei-Zhu Lecture at Columbia GSAPP 02 | page: Commons search | original 3540x2360 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated."
+      "notes": "Commons: Zhu Pei at Studio Pei-Zhu Lecture at Columbia GSAPP 02 | page: Commons search | original 3540x2360 | license permits commercial reuse; attribution required where applicable. FOP/personality rights not separately adjudicated.; source upgraded to 2200x1467 on 2026-12-08 from https://images.weserv.nl/?url=upload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F96%2FZhu_Pei_at_Studio_Pei-Zhu_Lecture_at_Columbia_GSAPP_02.jpg&w=2200&output=jpg"
     }
   ]
 }
